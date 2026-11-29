@@ -56,7 +56,7 @@ export const business: BusinessConfig = {
   },
   phone: '+20 155 463 7673',
   whatsappNumber: '201554637673',
-  email: '',
+  email: 'info@webinoo.online',
   address: {
     streetAddress: 'خدمات سحابية وعن بُعد تغطي كافة مناطق ومحافظات الكويت',
     locality: 'مدينة الكويت وجميع المحافظات',
