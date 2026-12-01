@@ -19,7 +19,7 @@ export const enBlogPosts: EnBlogPost[] = [
     description: 'A transparent, itemized breakdown of website design and development costs in Kuwait for 2026. Compare packages, e-commerce, and avoid hidden costs.',
     h1: 'How Much Does a Website Cost in Kuwait in 2026? Pricing Breakdown & Guide',
     pubDate: new Date('2026-10-01'),
-    author: 'webinOO Engineering Team',
+    author: 'webinOO',
     category: 'Kuwait Web Design',
     tags: ['Website Cost', 'Kuwait Market', 'Business Strategy', 'Web Design Kuwait'],
     targetKeyword: 'website cost in kuwait 2026',
@@ -29,7 +29,7 @@ export const enBlogPosts: EnBlogPost[] = [
 
 <p>When you seek quotations from local agencies and freelance web developers across Kuwait, you will quickly encounter bewildering price discrepancies. One freelancer might offer to build your website for 80 KWD, a traditional agency will quote 600 KWD, while established design consultancies may charge 2,500 KWD or more. This vast variance leaves most business owners wondering what constitutes a fair, realistic investment.</p>
 
-<p>In this comprehensive guide, our engineering team breaks down the true cost architecture of web development in Kuwait for 2026. We detail exactly what deliverables you should expect in each price tier and how to protect your organization from common hidden costs.</p>
+<p>This guide breaks down the true cost architecture of web development in Kuwait for 2026. We detail exactly what deliverables you should expect in each price tier and how to protect your organization from common hidden costs.</p>
 
 <hr />
 
@@ -138,189 +138,165 @@ export const enBlogPosts: EnBlogPost[] = [
 
 <p>Your website is not an administrative expense—it is your central digital sales asset. Avoid ultra-cheap 70 KWD templates that rely on abandoned WordPress themes, vulnerable plugins, and bloated code that will tarnish your brand's reputation. At the same time, do not overspend on bloated corporate systems when an agile, high-speed solution accomplishes your goals faster.</p>
 
-<p>If you would like a transparent, zero-obligation assessment of your project requirements in Kuwait, reach out to the webinOO engineering team today.</p>
+<p>If you would like a transparent, zero-obligation assessment of your project requirements in Kuwait, get in touch with webinOO.</p>
 `
   },
   {
     slug: 'local-seo-google-maps-kuwait',
-    title: 'How to Rank #1 on Google Maps & Local Search in Kuwait | webinOO',
-    description: 'Step-by-step Local SEO guide to rank your Kuwait business #1 on Google Maps, dominate the Local 3-Pack, optimize your Google Business Profile, and collect authentic reviews.',
-    h1: 'How to Rank #1 on Google Maps & Local Search in Kuwait',
+    title: 'Improving Your Google Maps Profile in Kuwait: What Google Itself Says | webinOO',
+    description: 'How Google decides local ranking, and what it says about name, address, service area, categories and verification, with practical steps.',
+    h1: 'Improving Your Google Maps Profile in Kuwait: What Google Itself Says',
     pubDate: new Date('2026-10-06'),
-    author: 'webinOO Engineering Team',
+    author: 'webinOO',
     category: 'Local SEO',
     tags: ['Google Maps Kuwait', 'Local SEO', 'Google Business Profile', 'Local 3-Pack'],
     targetKeyword: 'rank on google maps kuwait local seo',
-    readTimeMinutes: 7,
+    readTimeMinutes: 5,
     contentHtml: `
-<p>When an executive, homeowner, or resident in Kuwait searches for an urgent service—whether it is <em>"HVAC technician in Salmiya"</em>, <em>"executive cafe in Kuwait City"</em>, or <em>"contracting office in Shuwaikh Industrial"</em>—more than <strong>60% of all commercial clicks</strong> go directly to Google's <strong>Local 3-Pack</strong> at the very top of the search engine results page.</p>
+<blockquote><p><strong>Short answer (based on Google Business Profile help pages as of December 1, 2026):</strong> Google says local results are mainly based on relevance, distance and prominence, that there is no way to request or pay for a better local ranking, and that it keeps the algorithm details confidential. What you control is the accuracy of your profile: a real name, a correct address or service area, specific categories, and successful verification.</p></blockquote>
 
-<p>Dominating those top three map spots is never accidental. It is the direct result of systematic <strong>Local SEO</strong> execution and strategic <strong>Google Business Profile (GBP)</strong> optimization tailored to the geographical dynamics of Kuwait.</p>
+<p><em>Last updated: December 1, 2026. This guide was rebuilt on the official Google help pages listed at the end.</em></p>
 
-<p>In this guide, webinOO provides an actionable, five-step blueprint to rank your business at the top of Google Maps across Kuwait's key governorates.</p>
-
-<hr />
-
-<h2>1. Master NAP Consistency Across All Kuwait Directories</h2>
-
-<p>The foundational bedrock of Google Maps ranking in Kuwait is absolute <strong>NAP Consistency</strong> (Name, Address, Phone):</p>
+<h2>How Google decides local ranking</h2>
 
 <ul>
-  <li><strong>Business Name:</strong> Display your genuine registered commercial trade name accurately in both Arabic and English. Avoid excessive keyword stuffing (e.g., <em>"XYZ Co Best Cheapest Contracting Kuwait"</em>), as Google's algorithmic spam filters actively suspend profiles violating naming guidelines.</li>
-  <li><strong>Precise Physical Address:</strong> Specify your exact office, clinic, or showroom location down to the governorate, area, block, street, building number, and floor.</li>
-  <li><strong>Direct Local Phone Number:</strong> Provide an official local line starting with +965 that mirrors your business's verified WhatsApp contact number.</li>
+  <li><strong>Relevance:</strong> how well your profile matches what someone searches for. Google advises providing complete and detailed business information.</li>
+  <li><strong>Distance:</strong> how far the business is from the searcher. If the searcher does not share a location, Google uses what it knows about it.</li>
+  <li><strong>Prominence:</strong> how well known the business is. Google says this also draws on information such as how many websites link to the business and how many reviews it has, and that more reviews and positive ratings can help.</li>
 </ul>
 
-<hr />
+<p>The page gives no weight for any factor. Any figure attached to one of them (for example "60% for the category") does not come from Google.</p>
 
-<h2>2. Choose Your Primary Category with Surgical Precision</h2>
+<h2>The business name</h2>
 
-<p>Your primary category represents more than <strong>40% of your ranking weight</strong> in Google's local map algorithms:</p>
+<p>The name should reflect the real-world name as used on your storefront, website and stationery, and as known to customers. Adding unnecessary information to the name is not permitted and could lead to suspension of the profile. Address, category and hours go in their own sections.</p>
+
+<h2>Address or service area</h2>
 
 <ul>
-  <li>If you operate an attorney practice, select <strong>"Law Firm"</strong> as your primary category, not generic "Consultant".</li>
-  <li>If you run an architectural atelier, select <strong>"Interior Designer"</strong> or <strong>"Architectural Designer"</strong> rather than general "Commercial Services".</li>
-  <li>Secondary categories should be added thoughtfully to encompass auxiliary specializations, but your primary selection must align precisely with your core commercial activity.</li>
+  <li>Use a precise address. P.O. boxes and mailboxes at remote locations are not acceptable, and a virtual office the business does not operate from is not eligible for a profile.</li>
+  <li>A <strong>service-area business</strong> visits or delivers to customers and does not serve them at its own address (Google's examples: cleaning services and plumbers). Google says it should <strong>hide its address</strong> and set a service area, and it is allowed one profile for the whole area it serves.</li>
+  <li>A <strong>hybrid business</strong> serves customers at its address and also visits them. It can show its address and also set a service area. Without permanent on-site signage it does not qualify as a storefront and should be listed as a service-area business.</li>
+  <li>If the address has no street number or the system cannot find it, you can pin the location on the map.</li>
 </ul>
 
-<hr />
+<h2>Categories</h2>
 
-<h2>3. Systematically Gather & Respond to Authentic Local Reviews</h2>
+<p>Choose the most specific primary category the list offers (for example "Nail salon" rather than "Salon"). You cannot create a category. Google advises using a few additional categories for real departments or services, not one for every product, and not using categories as keywords. It says categories affect local ranking, without giving a percentage.</p>
 
-<p>Review volume, velocity, and average star ratings serve as direct ranking signals in Google Maps while establishing immediate social proof for discerning Kuwaiti clients:</p>
+<h2>Verification</h2>
 
 <ul>
-  <li><strong>Request Reviews at the Peak Satisfaction Moment:</strong> Immediately upon successful delivery of a project or consultation, send your client a direct, short link to your Google review modal via WhatsApp.</li>
-  <li><strong>Incorporate Natural Local Context in Your Responses:</strong> When thanking clients, naturally reference localized keywords: <em>"Thank you for trusting our team with the architectural finishing of your private villa in Al-Mutlaa. We wish you immense prosperity."</em></li>
-  <li><strong>Address Constructive Feedback Professionally:</strong> Never leave negative remarks unanswered. Address concerns calmly, offer direct executive contact, and demonstrate accountability to prospective clients reading your profile.</li>
+  <li>Verification methods are <strong>determined automatically by Google and cannot be changed</strong>. They depend on business type, public information, region and business hours, and more than one method may be needed.</li>
+  <li>Methods include phone or text, email, a live video call and a video recording. A live video call may not be available for every business.</li>
+  <li>Video recording works for storefront, service-area and hybrid businesses. The video must be <strong>filmed live, unedited and unbroken, at least 30 seconds, from a mobile device through the profile</strong>. It must not show sensitive information such as bank or ID numbers, or other people's faces.</li>
+  <li>If your business is eligible for video verification, Google recommends it. The pages do not name Kuwait, so what your own profile shows is the reference.</li>
 </ul>
 
-<hr />
+<h2>Practical steps</h2>
 
-<h2>4. Publish High-Resolution Original Photography Weekly</h2>
+<ol>
+  <li>Open your profile and make sure the name is the real name, with no additions.</li>
+  <li>If you serve customers at their locations, remove the address and set a service area.</li>
+  <li>Pick the most specific primary category and add a few honest ones.</li>
+  <li>Complete services, hours and contact details, and update them when anything changes.</li>
+  <li>Make your website match the profile on name and phone.</li>
+  <li>Ask only real customers for reviews. Google's own page ties prominence to the number of reviews and ratings.</li>
+</ol>
 
-<p>Google Business Profiles that frequently publish authentic photos achieve over <strong>300% more direction requests and phone calls</strong> compared to static profiles:</p>
+<h2>Sources (checked December 1, 2026)</h2>
 
 <ul>
-  <li>Upload clear exterior photography showing the street entrance or commercial tower signage to assist visiting clients.</li>
-  <li>Showcase your engineering, medical, or administrative team actively at work on real projects in Kuwait.</li>
-  <li>Strictly avoid generic stock photography. Google Cloud Vision AI easily identifies generic downloaded stock images and de-prioritizes unverified listings.</li>
+  <li><a href="https://support.google.com/business/answer/7091?hl=en" rel="noopener">Tips to improve your local ranking on Google</a></li>
+  <li><a href="https://support.google.com/business/answer/3038177?hl=en" rel="noopener">Guidelines for representing your business on Google</a></li>
+  <li><a href="https://support.google.com/business/answer/9157481?hl=en" rel="noopener">Manage your service areas for service-area &amp; hybrid businesses</a></li>
+  <li><a href="https://support.google.com/business/answer/7249669" rel="noopener">How to choose a category for your Business Profile</a></li>
+  <li><a href="https://support.google.com/business/answer/7107242?hl=en" rel="noopener">Verify your business on Google</a></li>
+  <li><a href="https://support.google.com/business/answer/14271705?hl=en" rel="noopener">Verify your business with a video recording</a></li>
 </ul>
 
-<hr />
+<h2>Have your profile reviewed</h2>
 
-<h2>5. Connect Your Profile to a High-Speed, Localized Website</h2>
-
-<p>A fatal mistake made by many Kuwaiti businesses is treating Google Maps in isolation, or linking their listing to an Instagram profile instead of a verified corporate domain.</p>
-
-<p>Google heavily favors profiles connected to a <strong>fast, custom-engineered website</strong> featuring:</p>
-
-<ul>
-  <li>Accurate <code>LocalBusiness</code> Schema.org structured data embedded in the code.</li>
-  <li>Dedicated location pages highlighting service areas across Kuwait (Capital, Hawally, Farwaniya, Jahra, Ahmadi, Mubarak Al-Kabeer).</li>
-  <li>Sub-second loading times on mobile devices.</li>
-</ul>
-
-<hr />
-
-<h2>Partner with webinOO for Local Search Domination</h2>
-
-<p>At <strong>webinOO</strong>, we manage Google Business Profile verifications, resolve suspended listings, and engineer high-speed localized web applications that capture high-intent local search demand across Kuwait. Contact our specialists today to begin your Local SEO audit.</p>
+<p>These points can be checked on your profile and website. Details are on the <a href="/en/services/local-seo-kuwait/">local SEO</a> page, and you can reach webinOO through the <a href="/en/contact/">contact page</a>. webinOO is an independent practice based in Kuwait.</p>
 `
   },
   {
     slug: 'geo-ai-search-future-kuwait',
-    title: 'Generative Engine Optimization (GEO): Ranking in ChatGPT & Gemini in Kuwait | webinOO',
-    description: 'Discover Generative Engine Optimization (GEO) in Kuwait. Learn how to train and position your business so ChatGPT, Google Gemini, and Perplexity recommend you to high-intent clients.',
-    h1: 'Generative Engine Optimization (GEO): Ranking in ChatGPT & Gemini in Kuwait',
+    title: 'GEO and AI Search Visibility in Kuwait: What Google and OpenAI Actually Say | webinOO',
+    description: 'What Google and OpenAI say a site needs to appear in AI answers, taken from their own pages, with a practical checklist for a business in Kuwait.',
+    h1: 'GEO and AI Search Visibility in Kuwait: What Google and OpenAI Actually Say',
     pubDate: new Date('2026-10-04'),
-    author: 'webinOO Engineering Team',
+    author: 'webinOO',
     category: 'AI Search',
     tags: ['Generative Engine Optimization', 'ChatGPT Kuwait', 'Google Gemini', 'AI Search Kuwait'],
     targetKeyword: 'generative engine optimization kuwait geo ai search',
-    readTimeMinutes: 7,
+    readTimeMinutes: 5,
     contentHtml: `
-<p>Have you observed how rapidly consumer search behavior in Kuwait is transforming?</p>
+<blockquote><p><strong>Short answer (based on Google and OpenAI pages as of December 1, 2026):</strong> Google says the basic SEO practices are what apply to AI Overviews and AI Mode, with no additional requirements and no special AI files or structured data. OpenAI says sites that block its OAI-SearchBot will not appear in ChatGPT search answers. These sources publish no criteria for how businesses are ranked inside AI answers, so no one can honestly promise top placement.</p></blockquote>
 
-<p>Instead of manually browsing through dozens of traditional search engine blue links, a growing demographic of executives, investors, and affluent consumers in Kuwait are turning directly to <strong>ChatGPT, Google Gemini, and Perplexity</strong>. They prompt these AI engines with complex, high-intent inquiries such as:</p>
+<p><em>Last updated: December 1, 2026. This guide was rebuilt on the official sources listed at the end.</em></p>
 
-<blockquote>
-  <p><em>"Recommend the top 3 licensed interior design firms in Kuwait specializing in luxury minimalist villas in Shuwaikh and Abdullah Al-Salem."</em></p>
-  <p><em>"Which specialized dental center in Hawally or Jabriya has the highest verified success rate for immediate implants?"</em></p>
-</blockquote>
+<h2>What GEO means</h2>
 
-<p>If your enterprise lacks a structured presence optimized for these Large Language Model (LLM) search engines, your brand will remain invisible in these AI recommendations.</p>
+<p>GEO is a marketing term for "generative engine optimization": getting your business mentioned, or your site cited, in answers from ChatGPT, Google AI Overviews, Perplexity and similar tools. It is not an official term at Google or OpenAI, and neither company describes a technique set separate from SEO.</p>
 
-<p>This reality has given rise to <strong>Generative Engine Optimization (GEO)</strong>—the practice of engineering your digital presence so that artificial intelligence algorithms select, synthesize, and cite your company as the authoritative answer.</p>
+<h2>What Google says</h2>
 
-<hr />
+<p>Google's guide for site owners on AI features in Search says:</p>
 
-<h2>Traditional SEO vs. Generative Engine Optimization (GEO)</h2>
-
-<table>
-  <thead>
-    <tr>
-      <th>Comparison Dimension</th>
-      <th>Traditional SEO</th>
-      <th>Generative Engine Optimization (GEO)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Core Objective</strong></td>
-      <td>Rank keywords on Search Engine Result Pages (SERPs) to earn organic clicks</td>
-      <td>Be synthesized and directly recommended as the trusted solution by LLMs</td>
-    </tr>
-    <tr>
-      <td><strong>Content Ingestion</strong></td>
-      <td>Crawlers scan keyword density, backlinks, and page metadata</td>
-      <td>AI engines evaluate factual consistency, semantic depth, and domain authority</td>
-    </tr>
-    <tr>
-      <td><strong>Output Format</strong></td>
-      <td>Ranked lists of hyperlinked titles and snippets</td>
-      <td>Concise, authoritative answers with attributed source footnotes</td>
-    </tr>
-    <tr>
-      <td><strong>User Experience</strong></td>
-      <td>User clicks through multiple tabs to find facts</td>
-      <td>User receives an immediate synthesized recommendation and contacts the recommended entity</td>
-    </tr>
-  </tbody>
-</table>
-
-<hr />
-
-<h2>4 Core Rules to Win AI Search Recommendations in Kuwait</h2>
-
-<h3>1. Authoritative 40-to-60 Word Direct Answer Summaries</h3>
-<p>Large Language Models prioritize clear, declarative information blocks that directly resolve specific inquiries without ambiguous corporate fluff. Every service page on your website should open with a crisp 40-to-60 word executive summary detailing your service scope, execution standards, and geographic coverage in Kuwait.</p>
-
-<h3>2. Granular Structured Data & JSON-LD Schemas</h3>
-<p>AI search models rely heavily on machine-readable Schema markup to verify real-world entity validity. Your code must feature rich schema declarations including:</p>
 <ul>
-  <li><code>LocalBusiness</code> and specific industry subtypes (<code>LegalService</code>, <code>MedicalBusiness</code>, <code>GeneralContractor</code>).</li>
-  <li><code>areaServed</code> tags covering specific Kuwaiti regions and cities.</li>
-  <li><code>hasOfferCatalog</code> detailing exact services, deliverables, and verified credentials.</li>
+  <li>To appear as a supporting link in AI Overviews or AI Mode, a page must be <strong>indexed and eligible to show in Google Search with a snippet</strong>. There are no additional technical requirements.</li>
+  <li>You do not need <strong>AI text files</strong> or <strong>special schema.org markup</strong> to appear in these features.</li>
+  <li>SEO fundamentals still apply: allow crawling in robots.txt and at the hosting level, link to your content internally, give a good page experience, keep important content in text, make structured data match the visible text, and keep your Business Profile information up to date.</li>
+  <li>Indexing and serving are not guaranteed even when everything is in place.</li>
+  <li>Traffic from these features is counted in the Search Console Performance report under the "Web" search type.</li>
 </ul>
 
-<h3>3. Root Deployment of <code>llms.txt</code></h3>
-<p>In 2025 and 2026, the emerging web standard <code>llms.txt</code> (analogous to <code>robots.txt</code>) has become essential for AI visibility. Positioned at your domain root, this file provides an organized markdown digest of your company's core services, leadership credentials, and landmark projects, enabling AI crawlers from OpenAI, Anthropic, and Google to ingest your expertise seamlessly.</p>
+<h2>What OpenAI says</h2>
 
-<h3>4. Cross-Web Brand Citation Consistency</h3>
-<p>AI models perform continuous automated fact-checking across digital ecosystems. If your website claims an address in Al Hamra Tower while your Google Maps profile lists an outdated location in Hawally, AI systems lose confidence in your entity data and refrain from recommending you. Unblemished consistency across all directories, news features, and social platforms is mandatory.</p>
+<p>OpenAI's crawler documentation describes two independent crawlers:</p>
 
-<hr />
+<ul>
+  <li><strong>OAI-SearchBot</strong> is for search. Sites that opt out will not be shown in ChatGPT search answers, though they can still appear as navigational links. OpenAI recommends allowing it in robots.txt.</li>
+  <li><strong>GPTBot</strong> is for model training. You can disallow it while allowing OAI-SearchBot.</li>
+</ul>
 
-<h2>How webinOO Implements GEO for Kuwait Enterprises</h2>
+<p>OpenAI also launched Business Hub for businesses. How it applies to contractors is covered in <a href="/en/blog/chatgpt-business-hub-kuwait-contractors/">Can a contracting or maintenance company appear in ChatGPT?</a></p>
 
-<p>At <strong>webinOO</strong>, Generative Engine Optimization is embedded into the core architectural code of every client website:</p>
+<h2>What about llms.txt and schema markup?</h2>
+
+<p>Google says neither is required to appear in its AI features. In the OpenAI pages I reviewed, llms.txt is not mentioned as a requirement. Having the file or the markup does no harm, but do not pay for them as if they were a condition for appearing.</p>
+
+<h2>A practical checklist for a business in Kuwait</h2>
 
 <ol>
-  <li>We write high-utility, localized editorial content that answers real commercial inquiries with technical authority.</li>
-  <li>We develop interconnected, multi-layered Schema.org architectures that anchor your business firmly within Google's Knowledge Graph.</li>
-  <li>We implement full <code>llms.txt</code> files and open AI crawler directives, guaranteeing your enterprise leads the next era of intelligent discovery in Kuwait.</li>
+  <li>Check in Search Console that your main service pages are indexed.</li>
+  <li>Make sure robots.txt allows Googlebot and OAI-SearchBot.</li>
+  <li>Write service pages in clear text: type of service, areas, completed work you can prove, and how to reach you.</li>
+  <li>Keep your name, phone and email identical across your site, your Google profile and other listings.</li>
+  <li>Keep your Google Business Profile up to date.</li>
+  <li>Track performance in Search Console, and ignore promises of results in ChatGPT.</li>
 </ol>
+
+<h2>Quick questions</h2>
+
+<p><strong>Is classic SEO dead?</strong> No. Google's own guide says SEO fundamentals are what apply to its AI features.</p>
+
+<p><strong>How long until I appear in ChatGPT or Gemini answers?</strong> The sources above publish no timeline, and Google says indexing and serving are not guaranteed.</p>
+
+<p><strong>Do I need to rebuild my website?</strong> The sources do not require it. Pages need to be crawlable, indexable and written in clear text.</p>
+
+<h2>Sources (checked December 1, 2026)</h2>
+
+<ul>
+  <li>Google Search Central, "AI features and your website": <a href="https://developers.google.com/search/docs/appearance/ai-features" rel="noopener">developers.google.com</a></li>
+  <li>OpenAI, "Overview of OpenAI Crawlers": <a href="https://developers.openai.com/api/docs/bots" rel="noopener">developers.openai.com/api/docs/bots</a></li>
+  <li>OpenAI, "Introducing Businesses in ChatGPT": <a href="https://openai.com/index/introducing-businesses-chatgpt/" rel="noopener">openai.com</a></li>
+</ul>
+
+<h2>Have your site reviewed</h2>
+
+<p>The points above can be checked on your site. Service details are on the <a href="/en/services/geo-ai-search-kuwait/">AI search visibility</a> page, and you can reach webinOO through the <a href="/en/contact/">contact page</a>. webinOO is an independent practice based in Kuwait.</p>
 `
   },
   {
@@ -329,7 +305,7 @@ export const enBlogPosts: EnBlogPost[] = [
     description: 'Comprehensive step-by-step guide to integrating Knet and Apple Pay payment gateways in Kuwait. Legal requirements, transaction fees, and comparing Tap, MyFatoorah, and Hesabe.',
     h1: 'Integrating Knet Payment Gateways in Kuwait: Full Guide for Businesses',
     pubDate: new Date('2026-10-02'),
-    author: 'webinOO Engineering Team',
+    author: 'webinOO',
     category: 'E-Commerce',
     tags: ['Knet Gateway', 'Payment Gateways Kuwait', 'Apple Pay Kuwait', 'E-Commerce Kuwait'],
     targetKeyword: 'knet payment gateway integration kuwait',
@@ -436,7 +412,7 @@ export const enBlogPosts: EnBlogPost[] = [
     description: 'The complete web design and Medical SEO guide for specialized clinics and doctors in Kuwait. MOH compliance, specialty procedure pages, and WhatsApp booking workflows.',
     h1: 'SEO & Digital Growth Guide for Medical Clinics in Kuwait',
     pubDate: new Date('2026-10-05'),
-    author: 'webinOO Engineering Team',
+    author: 'webinOO',
     category: 'Healthcare Web Design',
     tags: ['Clinic Web Design Kuwait', 'Medical SEO Kuwait', 'Healthcare Marketing', 'Doctor Websites'],
     targetKeyword: 'medical clinic website seo kuwait',
@@ -502,7 +478,7 @@ export const enBlogPosts: EnBlogPost[] = [
     description: 'An in-depth comparison of SEO vs paid sponsored ads (Instagram & Google) in Kuwait. Analyze customer acquisition costs, conversion intent, and long-term marketing ROI.',
     h1: 'SEO vs Sponsored Google Ads in Kuwait: Which Drives Higher ROI?',
     pubDate: new Date('2026-10-03'),
-    author: 'webinOO Engineering Team',
+    author: 'webinOO',
     category: 'Digital Marketing Strategy',
     tags: ['SEO vs Google Ads', 'Kuwait Digital Marketing', 'Marketing ROI', 'Organic Search'],
     targetKeyword: 'seo vs paid ads kuwait roi comparison',

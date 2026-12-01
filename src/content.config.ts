@@ -87,7 +87,7 @@ const blogCollection = defineCollection({
     description: z.string(),
     h1: z.string(),
     pubDate: z.date(),
-    author: z.string().default('فريق webinOO'),
+    author: z.string().default('webinOO'),
     category: z.string(),
     tags: z.array(z.string()),
     targetKeyword: z.string(),
