@@ -215,6 +215,8 @@ export const enBlogPosts: EnBlogPost[] = [
   <li><a href="https://support.google.com/business/answer/14271705?hl=en" rel="noopener">Verify your business with a video recording</a></li>
 </ul>
 
+<p>If your business has no shop, address and service-area details are in <a href="/en/blog/service-area-google-business-profile-kuwait/">a separate article</a>.</p>
+
 <h2>Have your profile reviewed</h2>
 
 <p>These points can be checked on your profile and website. Details are on the <a href="/en/services/local-seo-kuwait/">local SEO</a> page, and you can reach webinOO through the <a href="/en/contact/">contact page</a>. webinOO is an independent practice based in Kuwait.</p>
@@ -667,7 +669,7 @@ export const enBlogPosts: EnBlogPost[] = [
   {
     slug: 'service-area-google-business-profile-kuwait',
     title: 'Google Business Profile in Kuwait Without a Shop: Service Area and Address | webinOO',
-    description: 'What Google allows for a service business in Kuwait with no storefront: when to hide the address, how to set a service area, and common mistakes. Each point is tied to Google\'s own help pages.',
+    description: 'What Google allows for a service business in Kuwait with no storefront: when to hide the address, how to set a service area, and common mistakes. Based on Google\'s own help pages.',
     h1: 'Google Business Profile in Kuwait Without a Shop: Service Area and Address',
     pubDate: new Date('2026-12-03'),
     author: 'webinOO',
@@ -678,7 +680,7 @@ export const enBlogPosts: EnBlogPost[] = [
     contentHtml: `
 <blockquote><p><strong>Short answer (based on Google Business Profile help pages as of December 1, 2026):</strong> If you go to the customer and customers do not visit you at your address, you are a service-area business. Google says to hide your address in that case and to define the areas you serve by city or postal code. There is no radius option, and the limit is 20 areas.</p></blockquote>
 
-<p><em>Last updated: December 1, 2026. Google's rules can change. The source pages are listed at the end.</em></p>
+<p><em>Sources reviewed December 1, 2026. Google's rules can change. The Kuwait example and the checklist are webinOO's own, not Google's.</em></p>
 
 <p>This article is for businesses run from a home or a small office: cleaning, contracting, maintenance, air conditioning, moving. It covers setup only. Ranking factors and categories are in <a href="/en/blog/local-seo-google-maps-kuwait/">a separate article</a>.</p>
 
@@ -696,7 +698,7 @@ export const enBlogPosts: EnBlogPost[] = [
 
 <h2>When to hide the address</h2>
 
-<p>Google's guidelines say a service-area business "should hide" its address from customers. If you run the business from your residence, clear the address from the profile. Google's example is a plumber working from home.</p>
+<p>Google's service-area page says to remove your address if you do not serve customers there, and its guidelines say a service-area business "should hide" its address from customers. If you run the business from your residence, clear the address from the profile. Google's example is a plumber working from home.</p>
 
 <p>Other address rules:</p>
 
@@ -713,12 +715,12 @@ export const enBlogPosts: EnBlogPost[] = [
 <ul>
   <li>Up to <strong>20 areas</strong>, by city, postal code or another type of area.</li>
   <li>You <strong>cannot set a radius</strong> around your business. If you set one earlier, you cannot edit it and must switch to named areas.</li>
-  <li>The overall area should not extend much more than about <strong>2 hours of driving</strong> from where the business is based.</li>
+  <li>The overall area should not be more than about <strong>2 hours of driving</strong> from where the business is based.</li>
   <li>Be specific and accurate about where you work.</li>
   <li>Approved edits can take up to 48 hours to show.</li>
 </ul>
 
-<p>Example: a maintenance business working in Hawally, Salmiya and Jabriya lists those areas. It does not list all of Kuwait just because the number of areas allows it.</p>
+<p>Example (webinOO's, not Google's): a maintenance business working in Hawally, Salmiya and Jabriya lists those areas. It does not list all of Kuwait just because the number of areas allows it.</p>
 
 <h2>One profile</h2>
 
@@ -726,7 +728,7 @@ export const enBlogPosts: EnBlogPost[] = [
 
 <h2>The name</h2>
 
-<p>The name should be the real name of the business, as used on your website, stationery and with customers. Google does not allow marketing taglines or extra descriptions in the name, and says it can lead to suspension. Categories should not be used as keywords.</p>
+<p>The name should be the real name of the business, as used on your signage, stationery and branding. Google does not allow marketing taglines or extra descriptions in the name, and says it can lead to suspension. Google also says categories should not be used solely as keywords.</p>
 
 <h2>Verification</h2>
 
@@ -761,7 +763,6 @@ export const enBlogPosts: EnBlogPost[] = [
   <li>Google, "Guidelines for representing your business on Google": <a href="https://support.google.com/business/answer/3038177?hl=en" rel="nofollow noopener" target="_blank">support.google.com/business/answer/3038177</a></li>
   <li>Google, "Verify your business on Google": <a href="https://support.google.com/business/answer/7107242?hl=en" rel="nofollow noopener" target="_blank">support.google.com/business/answer/7107242</a></li>
   <li>Google, video verification requirements: <a href="https://support.google.com/business/answer/14271705?hl=en" rel="nofollow noopener" target="_blank">support.google.com/business/answer/14271705</a></li>
-  <li>Google, "Manage your business category": <a href="https://support.google.com/business/answer/7249669" rel="nofollow noopener" target="_blank">support.google.com/business/answer/7249669</a></li>
 </ul>
 
 <h2>If you want your profile reviewed</h2>

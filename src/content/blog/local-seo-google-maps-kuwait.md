@@ -69,6 +69,8 @@ lang: "ar"
 - Verify your business on Google: https://support.google.com/business/answer/7107242?hl=en
 - Verify your business with a video recording: https://support.google.com/business/answer/14271705?hl=en
 
+إذا كان نشاطك بلا محل، فتفاصيل العنوان ونطاق الخدمة في [مقال مستقل](/blog/service-area-google-business-profile-kuwait/).
+
 ## مراجعة ملفك
 
 يمكن مراجعة هذه النقاط على ملفك وموقعك. التفاصيل في صفحة [السيو المحلي](/services/local-seo-kuwait/)، وللتواصل [صفحة الاتصال](/contact/). webinOO ممارسة مستقلة في الكويت.
