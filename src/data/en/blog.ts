@@ -663,5 +663,110 @@ export const enBlogPosts: EnBlogPost[] = [
 
 <p>The points above can be checked on your site: robots.txt, indexing status, and service pages. Service details are on the <a href="/en/services/geo-ai-search-kuwait/">AI search visibility</a> page, and you can reach webinOO through the <a href="/en/contact/">contact page</a>. webinOO is an independent practice based in Kuwait.</p>
 `
+  },
+  {
+    slug: 'service-area-google-business-profile-kuwait',
+    title: 'Google Business Profile in Kuwait Without a Shop: Service Area and Address | webinOO',
+    description: 'What Google allows for a service business in Kuwait with no storefront: when to hide the address, how to set a service area, and common mistakes. Each point is tied to Google\'s own help pages.',
+    h1: 'Google Business Profile in Kuwait Without a Shop: Service Area and Address',
+    pubDate: new Date('2026-12-03'),
+    author: 'webinOO',
+    category: 'Local SEO',
+    tags: ['Google Business Profile', 'Service Area', 'Local SEO', 'Kuwait Service Businesses'],
+    targetKeyword: 'Google Business Profile service area Kuwait no shop',
+    readTimeMinutes: 5,
+    contentHtml: `
+<blockquote><p><strong>Short answer (based on Google Business Profile help pages as of December 1, 2026):</strong> If you go to the customer and customers do not visit you at your address, you are a service-area business. Google says to hide your address in that case and to define the areas you serve by city or postal code. There is no radius option, and the limit is 20 areas.</p></blockquote>
+
+<p><em>Last updated: December 1, 2026. Google's rules can change. The source pages are listed at the end.</em></p>
+
+<p>This article is for businesses run from a home or a small office: cleaning, contracting, maintenance, air conditioning, moving. It covers setup only. Ranking factors and categories are in <a href="/en/blog/local-seo-google-maps-kuwait/">a separate article</a>.</p>
+
+<h2>Service-area, hybrid or storefront?</h2>
+
+<p>Google describes three types:</p>
+
+<ul>
+  <li><strong>Service-area business:</strong> visits or delivers to customers and does not serve them at its own address. Google's examples are cleaning services and plumbers.</li>
+  <li><strong>Hybrid business:</strong> serves customers at its address and also visits or delivers to them, such as a dine-in restaurant that delivers. It can show its address and set a service area.</li>
+  <li><strong>Storefront:</strong> serves customers at its address.</li>
+</ul>
+
+<p>To show a storefront address, Google requires permanent signage with the business name at that address. A business without permanent signage is not eligible as a storefront and should be listed as a service-area business.</p>
+
+<h2>When to hide the address</h2>
+
+<p>Google's guidelines say a service-area business "should hide" its address from customers. If you run the business from your residence, clear the address from the profile. Google's example is a plumber working from home.</p>
+
+<p>Other address rules:</p>
+
+<ul>
+  <li>P.O. boxes and mailboxes at remote locations are not accepted.</li>
+  <li>A rented mailing address that you do not operate from (a virtual office) is not eligible, unless the office is staffed during business hours.</li>
+  <li>Do not put URLs or keywords in the address lines.</li>
+</ul>
+
+<h2>How to set the service area</h2>
+
+<p>In your profile: Edit profile, Location, then the service area section. According to Google's page:</p>
+
+<ul>
+  <li>Up to <strong>20 areas</strong>, by city, postal code or another type of area.</li>
+  <li>You <strong>cannot set a radius</strong> around your business. If you set one earlier, you cannot edit it and must switch to named areas.</li>
+  <li>The overall area should not extend much more than about <strong>2 hours of driving</strong> from where the business is based.</li>
+  <li>Be specific and accurate about where you work.</li>
+  <li>Approved edits can take up to 48 hours to show.</li>
+</ul>
+
+<p>Example: a maintenance business working in Hawally, Salmiya and Jabriya lists those areas. It does not list all of Kuwait just because the number of areas allows it.</p>
+
+<h2>One profile</h2>
+
+<p>A service-area business gets one profile for the whole area it serves. Google allows one profile per location only when each location has its own service area and its own staff. Do not create several profiles for the same area.</p>
+
+<h2>The name</h2>
+
+<p>The name should be the real name of the business, as used on your website, stationery and with customers. Google does not allow marketing taglines or extra descriptions in the name, and says it can lead to suspension. Categories should not be used as keywords.</p>
+
+<h2>Verification</h2>
+
+<p>Google says verification methods are determined automatically and cannot be changed. The options depend on the business type, public information, region and business hours, and some businesses need more than one method. Methods listed on the page include phone or text, email, a live video call, and a video recording.</p>
+
+<p>The pages do not list countries and do not promise any specific method for a business without a storefront. If no suitable option appears, Google advises contacting support. Live video calls are only available during the business hours of your location.</p>
+
+<h2>Common mistakes</h2>
+
+<ol>
+  <li>Entering a shop address or virtual office that is not real for your business.</li>
+  <li>Showing a home address to customers.</li>
+  <li>Setting a radius, or areas farther than you actually serve.</li>
+  <li>Creating more than one profile for the same business.</li>
+  <li>Adding keywords to the business name.</li>
+</ol>
+
+<h2>Quick checklist</h2>
+
+<ul>
+  <li>Do customers visit my address? If not, hide it.</li>
+  <li>Are my areas named by city or postal code, 20 or fewer?</li>
+  <li>Is the profile name just my usual business name?</li>
+  <li>Do the phone and website match the profile?</li>
+  <li>Can I receive a verification code by phone or email?</li>
+</ul>
+
+<h2>Sources (reviewed December 1, 2026)</h2>
+
+<ul>
+  <li>Google, "Manage your service areas for service-area &amp; hybrid businesses": <a href="https://support.google.com/business/answer/9157481?hl=en" rel="nofollow noopener" target="_blank">support.google.com/business/answer/9157481</a></li>
+  <li>Google, "Guidelines for representing your business on Google": <a href="https://support.google.com/business/answer/3038177?hl=en" rel="nofollow noopener" target="_blank">support.google.com/business/answer/3038177</a></li>
+  <li>Google, "Verify your business on Google": <a href="https://support.google.com/business/answer/7107242?hl=en" rel="nofollow noopener" target="_blank">support.google.com/business/answer/7107242</a></li>
+  <li>Google, video verification requirements: <a href="https://support.google.com/business/answer/14271705?hl=en" rel="nofollow noopener" target="_blank">support.google.com/business/answer/14271705</a></li>
+  <li>Google, "Manage your business category": <a href="https://support.google.com/business/answer/7249669" rel="nofollow noopener" target="_blank">support.google.com/business/answer/7249669</a></li>
+</ul>
+
+<h2>If you want your profile reviewed</h2>
+
+<p>A profile can be checked against the points above. Service details are on the <a href="/en/services/local-seo-kuwait/">local SEO</a> page.</p>
+`
   }
 ];
