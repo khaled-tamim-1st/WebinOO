@@ -54,3 +54,4 @@ webinOO provides end-to-end digital authority solutions for businesses in Kuwait
 - [أعمالنا](https://webinoo.online/portfolio/): Portfolio and client showcase.
 - [عن webinOO](https://webinoo.online/about/): Agency philosophy, standards, and bespoke coding commitment.
 - [تواصل معنا](https://webinoo.online/contact/): Direct WhatsApp consultation, phone, and project inquiries.
+- [هل تظهر شركة المقاولات أو الصيانة في ChatGPT؟ ما يتيحه Business Hub فعلاً](https://webinoo.online/blog/chatgpt-business-hub-kuwait-contractors/): What OpenAI's Businesses in ChatGPT allows as of Dec 1, 2026, sourced to OpenAI and Google pages.

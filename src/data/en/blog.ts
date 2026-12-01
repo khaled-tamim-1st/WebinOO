@@ -601,5 +601,91 @@ export const enBlogPosts: EnBlogPost[] = [
 
 <p>Paid advertising is like renting an apartment: you pay rent to live there, and if you stop paying, you are out on the street. <strong>SEO is like building and owning your commercial property.</strong> It requires upfront discipline and strategic execution, but it establishes a permanent, appreciating asset that pays dividends for years to come.</p>
 `
+  },
+  {
+    slug: 'chatgpt-business-hub-kuwait-contractors',
+    title: 'Can a Kuwait Contracting or Maintenance Company Appear in ChatGPT? What Business Hub Actually Allows (Dec 2026) | webinOO',
+    description: 'OpenAI launched Businesses in ChatGPT in November 2026. Who can claim a profile, where contractors fit, and which free steps help without promises. Every claim is sourced.',
+    h1: 'Can a Contracting or Maintenance Company Appear in ChatGPT? What Business Hub Actually Allows',
+    pubDate: new Date('2026-12-01'),
+    author: 'webinOO',
+    category: 'AI Search Visibility',
+    tags: ['ChatGPT for Business', 'Business Hub', 'AI Search Visibility', 'Kuwait Contractors'],
+    targetKeyword: 'contractor visibility in ChatGPT',
+    readTimeMinutes: 6,
+    contentHtml: `
+<blockquote><p><strong>Short answer (based on OpenAI's pages as of December 1, 2026):</strong> Businesses in ChatGPT is still in beta. OpenAI's help page separates two groups: local stores and restaurants, and ecommerce and online services. It does not name contracting or maintenance companies, and it does not name Kuwait. So the published pages cannot tell you whether your business can claim a profile. The practical check is to search for your company name inside Business Hub.</p></blockquote>
+
+<p><em>Last updated: December 1, 2026. The program is new and its rules can change. Sources are listed at the end.</em></p>
+
+<h2>What launched</h2>
+
+<p>On November 10, 2026, OpenAI announced <strong>Businesses in ChatGPT</strong> as a beta. In <strong>Business Hub</strong>, a business can claim its profile in ChatGPT, update its details, and see aggregated insights such as mentions and website clicks.</p>
+
+<p>On November 19, 2026, OpenAI added an update: ecommerce and online service businesses based outside the U.S. can now claim a profile and publish Business Agents.</p>
+
+<h2>Who can claim a profile</h2>
+
+<p>The help page describes two groups:</p>
+
+<ul>
+  <li><strong>Local stores and restaurants:</strong> search for an existing listing and claim it. Outside the U.S., some listings can be claimed with the business phone number or website domain. Adding a new local listing is generally unavailable.</li>
+  <li><strong>Ecommerce and online services:</strong> can claim an existing profile or add one where ChatGPT and the required verification are available. Eligible businesses with a website can also set up an agent.</li>
+</ul>
+
+<p>A contracting or maintenance company that works at the client's site is not clearly a store, a restaurant, or an online service. The page does not classify it. OpenAI's policy also says it may hold off on other categories until it has the safeguards for them, and that eligibility may change.</p>
+
+<p>No country list appears in the pages reviewed. The help page says verification methods vary by listing and are shown inside Business Hub.</p>
+
+<h2>What not to do</h2>
+
+<p>The help page warns: if your listing is missing, do not claim another branch and do not add your business as an online business just to continue. The policy bans fake or duplicate profiles and requires truthful details, including address or service area. Anyone promising a guaranteed profile for a contracting company should explain how they get past those rules.</p>
+
+<h2>What a successful claim gives you</h2>
+
+<ul>
+  <li>Updates to name, category, address or service area, hours, contact details, and services.</li>
+  <li>Verification options shown on the listing, such as phone, business email, or website domain (a DNS record, without changing the public phone number).</li>
+  <li>Aggregated insights (mentions, clicks, topics). A blank metric can mean the reporting threshold was not reached.</li>
+  <li>Business Agents, for eligible ecommerce and online service businesses only.</li>
+</ul>
+
+<p>The pages publish no criteria for how businesses are ranked in ChatGPT answers. No one can honestly promise that your company will be recommended.</p>
+
+<h2>What helps even without a profile</h2>
+
+<p>These steps are free and documented by the companies themselves:</p>
+
+<ol>
+  <li><strong>Allow OAI-SearchBot in robots.txt.</strong> OpenAI's crawler documentation says sites that opt out of it will not appear in ChatGPT search answers, though they can still appear as navigational links. It is separate from GPTBot, which is for training.</li>
+  <li><strong>Check that your pages are indexed in Google.</strong> Google's guide says a page must be indexed and eligible to show with a snippet to be a supporting link in AI Overviews and AI Mode, with no additional technical requirements.</li>
+  <li><strong>Skip special AI files.</strong> Google says you do not need AI text files or special schema.org markup to appear in these features.</li>
+  <li><strong>Keep your Google Business Profile up to date.</strong> Google lists it among the basics.</li>
+  <li><strong>Write real service pages in plain text:</strong> type of work, areas served, completed work you can prove, and how to reach you. Important content should be text, not images.</li>
+  <li><strong>Keep your phone, email, and name identical</strong> across your site and listings, since Business Hub verifies through phone, email, and domain.</li>
+</ol>
+
+<h2>Quick questions</h2>
+
+<p><strong>Do I need a ChatGPT agent for my company?</strong> According to the help page, agents are for eligible ecommerce and online service businesses. Contractors are not named.</p>
+
+<p><strong>Does claiming a profile cost money?</strong> No. The page says claiming an eligible business, managing its information and viewing insights does not require buying ads.</p>
+
+<p><strong>Can an agency guarantee my company shows up in ChatGPT?</strong> Nothing in OpenAI's documentation supports such a promise.</p>
+
+<h2>Sources (checked December 1, 2026)</h2>
+
+<ul>
+  <li>OpenAI, "Introducing Businesses in ChatGPT" (Nov 10, 2026, updated Nov 19): <a href="https://openai.com/index/introducing-businesses-chatgpt/" rel="noopener">openai.com/index/introducing-businesses-chatgpt</a></li>
+  <li>OpenAI Help, "Setting up your business on ChatGPT": <a href="https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt" rel="noopener">help.openai.com</a></li>
+  <li>OpenAI, Businesses in ChatGPT policy: <a href="https://openai.com/policies/businesses-in-chatgpt/" rel="noopener">openai.com/policies/businesses-in-chatgpt</a></li>
+  <li>OpenAI, "Overview of OpenAI Crawlers": <a href="https://developers.openai.com/api/docs/bots" rel="noopener">developers.openai.com/api/docs/bots</a></li>
+  <li>Google Search Central, "AI features and your website": <a href="https://developers.google.com/search/docs/appearance/ai-features" rel="noopener">developers.google.com</a></li>
+</ul>
+
+<h2>If you want your site reviewed</h2>
+
+<p>The points above can be checked on your site: robots.txt, indexing status, and service pages. Service details are on the <a href="/en/services/geo-ai-search-kuwait/">AI search visibility</a> page, and you can reach webinOO through the <a href="/en/contact/">contact page</a>. webinOO is an independent practice based in Kuwait.</p>
+`
   }
 ];
