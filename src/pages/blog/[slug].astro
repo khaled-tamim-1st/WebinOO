@@ -538,7 +538,7 @@ const articleSchema = {
   /* Two Column Layout Grid */
   .article-layout-grid {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 40px;
     align-items: start;
     margin-bottom: 64px;
@@ -553,6 +553,7 @@ const articleSchema = {
 
   /* Main Card */
   .article-card-main {
+    min-width: 0;
     background: var(--color-bg-card, #fffefa);
     border: 1px solid var(--color-border-default, #ddd5e1);
     border-radius: var(--radius-xl, 30px);
@@ -626,6 +627,8 @@ const articleSchema = {
      MARKDOWN CONTENT COMPREHENSIVE STYLING
      ========================================================================== */
   .markdown-content {
+    min-width: 0;
+    overflow-wrap: anywhere;
     font-family: var(--font-arabic);
     font-size: 17px;
     line-height: 2.05;
@@ -766,6 +769,13 @@ const articleSchema = {
   .markdown-content :global(ol li::marker) {
     color: var(--color-primary, #6518ac);
     font-weight: 700;
+  }
+
+  @media (max-width: 640px) {
+    .markdown-content :global(table) {
+      display: block;
+      overflow-x: auto;
+    }
   }
 
   /* Responsive Modern Tables */
