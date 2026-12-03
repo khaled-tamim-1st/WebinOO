@@ -37,10 +37,12 @@ export interface BusinessConfig {
   };
   social: {
     instagram: string;
-    linkedin: string;
+    linkedin?: string; // no live LinkedIn company page yet
     x: string;
     github?: string;
   };
+  alternateName?: string;
+  profiles?: string[];
 }
 
 export const business: BusinessConfig = {
@@ -100,9 +102,16 @@ export const business: BusinessConfig = {
   },
   social: {
     instagram: 'https://instagram.com/webinoo_kw',
-    linkedin: 'https://linkedin.com/company/webinoo',
     x: 'https://x.com/webinoo_kw',
   },
+  alternateName: 'ويبينو',
+  // Verified live directory profiles only.
+  profiles: [
+    'https://www.sortlist.com/agency/webinoo',
+    'https://www.brownbook.net/business/56183155/webinoo',
+    'https://www.provenexpert.com/webinoo/',
+    'https://www.hotfrog.com/company/AaI4tr95ctCm_fxRULi0ew/webinoo/hawally/web-design',
+  ],
 };
 
 /**

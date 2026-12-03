@@ -44,6 +44,7 @@ const baseSchema = [
     '@type': 'LocalBusiness',
     '@id': `${siteBase}/#organization`,
     name: business.name,
+    ...(business.alternateName ? { alternateName: business.alternateName } : {}),
     legalName: business.legalName,
     url: siteBase,
     logo: `${siteBase}/webinoo-logo.png`,
@@ -69,8 +70,8 @@ const baseSchema = [
     priceRange: '$$',
     sameAs: [
       business.social.instagram,
-      business.social.linkedin,
       business.social.x,
+      ...(business.profiles ?? []),
     ].filter(Boolean),
   },
   {
