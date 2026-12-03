@@ -212,6 +212,33 @@ const faqs = [
       </div>
     </section>
 
+    <!-- Areas strip: internal links to per-area pages -->
+    <section id="areas" class="container section areas-strip" aria-labelledby="areas-title">
+      <div class="eyebrow">قريب منك أينما كنت بالكويت</div>
+      <h2
+        id="areas-title"
+        class="section-head"
+        style="font-size:clamp(28px,3.4vw,40px);line-height:1.35;letter-spacing:-.04em;margin:14px 0;"
+      >
+        خدماتنا حسب المنطقة
+      </h2>
+      <p style="color:#716b7a;line-height:1.9;font-size:15px;max-width:640px;margin:0;">
+        كل منطقة بالكويت لها طبيعة شغل وبحث مختلفة. اختر منطقتك وشوف شلون نخلي
+        نشاطك يظهر لعملائها في Google وخرائط البحث.
+      </p>
+      <ul class="areas-strip-list" role="list">
+        <li><a href="/areas/kuwait-city/"><MapPin size={14} /> مدينة الكويت</a></li>
+        <li><a href="/areas/hawally/"><MapPin size={14} /> حولي</a></li>
+        <li><a href="/areas/salmiya/"><MapPin size={14} /> السالمية</a></li>
+        <li><a href="/areas/farwaniya/"><MapPin size={14} /> الفروانية والشويخ والري</a></li>
+        <li><a href="/areas/jahra/"><MapPin size={14} /> الجهراء</a></li>
+        <li><a href="/areas/ahmadi/"><MapPin size={14} /> الأحمدي والفحيحيل</a></li>
+      </ul>
+      <a href="/areas/" class="button button-quiet areas-strip-more">
+        كل المناطق اللي نخدمها <ArrowLeft size={16} />
+      </a>
+    </section>
+
     <!-- 4.5 Google / SEO Section -->
     <section id="why-webinoo" class="showcase">
       <div class="container showcase-grid">
@@ -433,6 +460,35 @@ const faqs = [
   }
   .service-item:hover .service-arrow {
     transform: translateX(-4px);
+  }
+  .areas-strip-list {
+    list-style: none;
+    padding: 0;
+    margin: 26px 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .areas-strip-list a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 18px;
+    border: 1px solid var(--color-border-default, #ddd5e1);
+    border-radius: 999px;
+    background: var(--color-bg-card, #fff);
+    color: inherit;
+    text-decoration: none;
+    font-size: 15px;
+    transition: border-color 0.2s, color 0.2s;
+  }
+  .areas-strip-list a:hover {
+    border-color: #722caf;
+    color: #722caf;
+  }
+  .areas-strip-more {
+    margin-top: 22px;
+    display: inline-flex;
   }
   .showcase {
     background: var(--color-bg-alt, #eee8f0);
