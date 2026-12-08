@@ -473,7 +473,7 @@ export const enBlogPosts: EnBlogPost[] = [
 
 <h2>How webinOO Accelerates Clinic Growth</h2>
 
-<p>At <strong>webinOO</strong>, we build bespoke, high-performance web applications for specialized clinics and medical practices in Kuwait. We implement clean, calming healthcare aesthetics, embed <code>MedicalBusiness</code> Schema markup, and optimize your <a href="/en/services/local-seo-kuwait/">local search authority</a> across all Kuwait governorates. Site builds are covered under <a href="/en/services/web-design-kuwait/">corporate web design in Kuwait</a>, and you can reach out through the <a href="/en/contact/">contact page</a>.</p>
+<p>At <strong>webinOO</strong>, we build bespoke, high-performance web applications for specialized clinics and medical practices in Kuwait. We implement clean, calming healthcare aesthetics, embed <code>MedicalBusiness</code> Schema markup, and optimize your <a href="/en/services/local-seo-kuwait/">local search authority</a> across all Kuwait governorates. Site builds are covered under <a href="/en/services/web-design-kuwait/">corporate web design in Kuwait</a>. To discuss a clinic website, use the <a href="/en/contact/">contact page</a>.</p>
 
 <p>Related guides: <a href="/en/blog/local-seo-google-maps-kuwait/">improving your Google Maps profile in Kuwait</a>, <a href="/en/blog/service-area-google-business-profile-kuwait/">Google Business Profile with a service area</a> and <a href="/en/blog/geo-ai-search-future-kuwait/">GEO and AI search visibility in Kuwait</a>.</p>
 `
