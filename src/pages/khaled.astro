@@ -3,7 +3,7 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import Header from '@/components/layout/Header.astro';
 import Footer from '@/components/layout/Footer.astro';
 import Profile from '@/components/khaled/Profile.astro';
-import { khaledProfile } from '@/data/khaled-profile';
+import { khaledProfile, khaledLinks } from '@/data/khaled-profile';
 
 const copy = khaledProfile.ar;
 
@@ -14,6 +14,7 @@ const schema = {
   alternateName: 'Khaled Tamim',
   url: 'https://webinoo.online/khaled/',
   jobTitle: 'مؤسس Webinoo',
+  sameAs: khaledLinks.map((l) => l.href),
   worksFor: { '@type': 'Organization', name: 'Webinoo', url: 'https://webinoo.online/' },
 };
 ---
