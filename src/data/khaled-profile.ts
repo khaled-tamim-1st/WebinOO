@@ -266,3 +266,10 @@ export const khaledWhatsApp = {
     en: 'Hi Khaled, I found your profile page and would like to talk.',
   },
 };
+
+export const khaledSameAs = [
+  ...khaledLinks.map((l) => l.href),
+  'https://dev.to/khaledtamim',
+  'https://hashnode.com/@khaledtamim',
+  'https://www.producthunt.com/@khaledtamim',
+];
