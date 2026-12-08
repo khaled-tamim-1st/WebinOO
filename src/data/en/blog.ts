@@ -407,7 +407,7 @@ export const enBlogPosts: EnBlogPost[] = [
 
 <h2>Let webinOO Engineer Your E-Commerce Checkout</h2>
 
-<p>At <strong>webinOO</strong>, we seamlessly integrate Knet and Apple Pay gateways into <a href="/en/services/custom-websites-kuwait/">custom websites</a> and e-commerce platforms. We write rock-solid webhook listeners, test transaction flows end-to-end, and prepare all mandatory policy documentation so your merchant account gets approved without delays. Gateways inspect the live website before approval, so see <a href="/en/services/web-design-kuwait/">corporate web design in Kuwait</a> for the site itself. Restaurants and cafes that take online orders can also read the <a href="/en/industries/restaurants-cafes-websites/">sector page for restaurants and cafes</a>.</p>
+<p>At <strong>webinOO</strong>, we seamlessly integrate Knet and Apple Pay gateways into <a href="/en/services/custom-websites-kuwait/">custom websites</a> and e-commerce platforms. We write rock-solid webhook listeners, test transaction flows end-to-end, and prepare all mandatory policy documentation so your merchant account gets approved without delays. Gateways usually inspect the live website before approval, so see <a href="/en/services/web-design-kuwait/">corporate web design in Kuwait</a> for the site itself. Restaurants and cafes taking online orders can read the <a href="/en/industries/restaurants-cafes-websites/">sector page for their industry</a>.</p>
 `
   },
   {
