@@ -1,0 +1,243 @@
+---
+import '@/styles/case-study.css';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Header from '@/components/layout/Header.astro';
+import Footer from '@/components/layout/Footer.astro';
+import Breadcrumbs from '@/components/common/Breadcrumbs.astro';
+import CTA from '@/components/common/CTA.astro';
+import { ArrowUpRight, ShieldCheck } from '@lucide/astro';
+
+const breadcrumbs = [
+  { label: "الرئيسية", href: "/" },
+  { label: "أعمالنا ودراسات الحالة", href: "/portfolio/" },
+  { label: "قالب موقع مكتب محاماة" },
+];
+
+const pageSchema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://webinoo.online/portfolio/law-firm-website-template/#webpage",
+    "url": "https://webinoo.online/portfolio/law-firm-website-template/",
+    "name": "قالب موقع مكتب محاماة: 30 صفحة بالعربي والإنجليزي",
+    "description": "قالب موقع جاهز لمكاتب المحاماة في الكويت: 30 صفحة بالعربي والإنجليزي، بيانات LegalService، وخريطة موقع بروابط hreflang. افتح النسخة التجريبية وتصفح كل الصفحات.",
+    "inLanguage": "ar-KW",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "isPartOf": {
+      "@id": "https://webinoo.online/#website"
+    },
+    "about": {
+      "@type": "Thing",
+      "name": "Law firm website template for Kuwait"
+    }
+  }
+];
+---
+
+<BaseLayout
+  title="قالب موقع مكتب محاماة في الكويت: 30 صفحة بالعربي والإنجليزي | Webinoo"
+  description="قالب موقع جاهز لمكاتب المحاماة في الكويت: 30 صفحة بالعربي والإنجليزي، بيانات LegalService، وخريطة موقع بروابط hreflang. افتح النسخة التجريبية وتصفح كل الصفحات."
+  lang="ar"
+  schema={pageSchema}
+>
+  <Header slot="header" lang="ar" />
+
+  <main class="clash-case-study law-template-page">
+    <header class="case-hero">
+      <div class="container hero-container">
+        <Breadcrumbs items={breadcrumbs} />
+
+        <div class="hero-badges">
+          <span class="badge-pill badge-primary">قالب موقع</span>
+          <span class="badge-pill badge-green">عربي + إنجليزي</span>
+          <span class="badge-pill badge-coral">مكاتب المحاماة في الكويت</span>
+        </div>
+
+        <h1 class="hero-title">قالب موقع مكتب محاماة: 30 صفحة بالعربي والإنجليزي</h1>
+        <p class="hero-lead">موقع كامل لمكتب محاماة كويتي، معروض هنا بمكتب وهمي اسمه المرقاب. افتح النسخة التجريبية وتصفح كل صفحة باللغتين.</p>
+
+        <div class="hero-actions">
+          <a href="https://demo.webinoo.online/law/" target="_blank" rel="noopener" class="live-store-button">
+            <span>افتح النسخة التجريبية</span>
+            <ArrowUpRight size={18} />
+          </a>
+          <a href="https://demo.webinoo.online/law/en/" target="_blank" rel="noopener" class="inline-store-link">افتح النسخة الإنجليزية</a>
+        </div>
+
+        <div class="zero-ad-alert">
+          <div class="zero-ad-header">
+            <ShieldCheck size={22} class="alert-icon" />
+            <strong>المكتب وهمي. النسخة التجريبية مبعدة عن Google عن قصد، فهذه الصفحة هي اللي تظهر وتنشارك.</strong>
+          </div>
+        </div>
+
+        <div class="bento-kpi-grid">
+          <div class="kpi-card highlight-card">
+            <div class="kpi-label">الصفحات</div>
+            <div class="kpi-value">30</div>
+            <div class="kpi-delta positive">15 صفحة لكل لغة</div>
+            <div class="kpi-sub">الرئيسية، من نحن، الفريق، الخدمات، المقالات، والتواصل</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">اللغات</div>
+            <div class="kpi-value">عربي + إنجليزي</div>
+            <div class="kpi-delta positive">عربي من اليمين لليسار وإنجليزي</div>
+            <div class="kpi-sub">زر تبديل اللغة في كل صفحة</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">البيانات المنظمة</div>
+            <div class="kpi-value">LegalService</div>
+            <div class="kpi-delta positive">JSON-LD في كل صفحة فحصتها</div>
+            <div class="kpi-sub">مع Article وFAQPage وBreadcrumbList حيث تنطبق</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">خريطة الموقع</div>
+            <div class="kpi-value">30 رابط</div>
+            <div class="kpi-delta positive">مع روابط hreflang</div>
+            <div class="kpi-sub">النسخة العربية والإنجليزية مربوطتان ببعض</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Lighthouse (جوال)</div>
+            <div class="kpi-value">100</div>
+            <div class="kpi-delta positive">الصفحة الرئيسية: إتاحة الاستخدام وأفضل الممارسات</div>
+            <div class="kpi-sub">الأداء من 97 إلى 100 في ثلاث تجارب، 8 ديسمبر 2026</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">الجوال</div>
+            <div class="kpi-value">شريط اتصال</div>
+            <div class="kpi-delta positive">أزرار اتصال وحجز ثابتة</div>
+            <div class="kpi-sub">تظهر أسفل شاشة الهاتف</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="container law-body">
+      <section class="case-section" id="screenshots">
+        <div class="section-tag">لقطات الشاشة</div>
+        <h2>شكل النسخة التجريبية</h2>
+        <p>لقطات من النسخة الحية بتاريخ 8 ديسمبر 2026. كل زوج يعرض نسخة الكمبيوتر ونسخة الهاتف.</p>
+          <h3 class="law-shot-title">الصفحة الرئيسية</h3>
+          <div class="law-shot-row">
+            <figure class="law-shot law-shot-d">
+              <img src="/portfolio/law-template/ar-home-d.webp" alt="النسخة التجريبية لمكتب المرقاب للمحاماة، الصفحة الرئيسية على الكمبيوتر" width="1200" height="1250" decoding="async" />
+              <figcaption>الكمبيوتر</figcaption>
+            </figure>
+            <figure class="law-shot law-shot-m">
+              <img src="/portfolio/law-template/ar-home-m.webp" alt="النسخة التجريبية لمكتب المرقاب للمحاماة، الصفحة الرئيسية على الهاتف" width="390" height="1400" decoding="async" />
+              <figcaption>الهاتف</figcaption>
+            </figure>
+          </div>
+          <h3 class="law-shot-title">صفحة خدمة: الشركات والتجاري</h3>
+          <div class="law-shot-row">
+            <figure class="law-shot law-shot-d">
+              <img src="/portfolio/law-template/ar-svc-d.webp" alt="النسخة التجريبية لمكتب المرقاب للمحاماة، صفحة خدمة على الكمبيوتر" width="1200" height="1083" decoding="async" />
+              <figcaption>الكمبيوتر</figcaption>
+            </figure>
+            <figure class="law-shot law-shot-m">
+              <img src="/portfolio/law-template/ar-svc-m.webp" alt="النسخة التجريبية لمكتب المرقاب للمحاماة، صفحة خدمة على الهاتف" width="390" height="1400" decoding="async" />
+              <figcaption>الهاتف</figcaption>
+            </figure>
+          </div>
+      </section>
+
+      <section class="case-section" id="included">
+        <div class="section-tag">محتويات القالب</div>
+        <h2>الصفحات والكود وإعداد البحث</h2>
+        <p>كل اللي تحت موجود الحين في النسخة الحية، وتقدر تتأكد منه في صفحاتها.</p>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <thead><tr><th>الجزء</th><th>شنو فيه</th></tr></thead>
+            <tbody>
+                <tr><td><strong>الصفحات</strong></td><td>الرئيسية، من نحن، الفريق، فهرس الخدمات، 6 صفحات خدمات (الشركات والتجاري، تأسيس الشركات، العقارات، التحكيم، الجنائي، الأحوال الشخصية)، فهرس المقالات مع 3 مقالات، والتواصل. 15 صفحة لكل لغة، 30 صفحة بالمجموع.</td></tr>
+                <tr><td><strong>اللغات</strong></td><td>العربية (من اليمين لليسار) على /law/ والإنجليزية على /law/en/. كل صفحة تربط بنسختها بالثانية.</td></tr>
+                <tr><td><strong>البيانات المنظمة</strong></td><td>LegalService JSON-LD فيه الخدمات وساعات العمل والعنوان. FAQPage في صفحات الخدمات. Article وBreadcrumbList في المقالات.</td></tr>
+                <tr><td><strong>خريطة الموقع</strong></td><td>ملف sitemap.xml يضم الـ30 رابط، ولكل رابط نسخ hreflang للعربي والإنجليزي.</td></tr>
+                <tr><td><strong>كود الصفحة</strong></td><td>رابط canonical ونسخ hreflang ووسوم Open Graph في كل صفحة.</td></tr>
+                <tr><td><strong>التواصل</strong></td><td>صفحة تواصل فيها نموذج استفسار (نموذج تجريبي في هذه النسخة)، وهاتف وبريد المكتب، وزر حجز في الأعلى، وشريط اتصال على الهاتف.</td></tr>
+                <tr><td><strong>السرعة</strong></td><td>صفحات HTML ثابتة، وخط Cairo مستضاف مع الموقع، وبدون سكربتات طرف ثالث أو طلبات خارجية في الصفحة الرئيسية.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="case-section" id="client-gets">
+        <div class="section-tag">شنو يحصل العميل</div>
+        <h2>شنو يتغير لما يصير موقع مكتب حقيقي</h2>
+        <div class="challenges-grid">
+            <div class="challenge-item">
+              <h4>1. الصفحات الـ30 بنص جديد</h4>
+              <p>اسم المكتب ومجالات العمل والفريق والمقالات تحل محل نص النسخة التجريبية، بالعربي والإنجليزي.</p>
+            </div>
+            <div class="challenge-item">
+              <h4>2. هوية المكتب</h4>
+              <p>الاسم والألوان وبيانات التواصل تنضبط من ملف إعدادات واحد، فيبقى التصميم موحد في كل الصفحات.</p>
+            </div>
+            <div class="challenge-item">
+              <h4>3. إطلاق جاهز للظهور</h4>
+              <p>يُشال وسم noindex وحظر robots.txt على دومين المكتب. وتُرسل خريطة الموقع إلى Google Search Console بعد الإطلاق.</p>
+            </div>
+            <div class="challenge-item">
+              <h4>4. سعر حسب النطاق</h4>
+              <p>السعر يعتمد على عدد الصفحات وكمية المحتوى المطلوب كتابته. ارسل رسالة وتاخذ عرض سعر.</p>
+            </div>
+        </div>
+      </section>
+
+      <section class="case-section" id="scores">
+        <div class="section-tag">نتائج مقاسة</div>
+        <h2>نتائج Lighthouse على الجوال</h2>
+        <p>جرت التجربة يوم 8 ديسمبر 2026 بإصدار Lighthouse 13.7.0 وإعدادات الجوال على النسخة الحية. النتائج تتغير شوي بين تجربة وثانية.</p>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <thead><tr><th>الصفحة</th><th>الفئة</th><th>النتيجة</th></tr></thead>
+            <tbody>
+                <tr><td>الصفحة الرئيسية</td><td>الأداء</td><td><strong>من 97 إلى 100 (ثلاث تجارب: 100 و100 و97)</strong></td></tr>
+                <tr><td>الصفحة الرئيسية</td><td>إتاحة الاستخدام</td><td><strong>100</strong></td></tr>
+                <tr><td>الصفحة الرئيسية</td><td>أفضل الممارسات</td><td><strong>100</strong></td></tr>
+                <tr><td>صفحة خدمة</td><td>الأداء</td><td><strong>94 (ثلاث تجارب، تحرك التخطيط 0.146)</strong></td></tr>
+                <tr><td>صفحة خدمة</td><td>إتاحة الاستخدام وأفضل الممارسات</td><td><strong>100 و100</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>فئة SEO تظهر أقل في النسخة التجريبية (حوالي 0.7) لأن النسخة مضبوطة على noindex عن قصد. موقع العميل بعد الإطلاق ما يحمل هذا الوسم.</p>
+      </section>
+
+      <section class="case-section" id="fictional">
+        <div class="section-tag">عن النسخة التجريبية</div>
+        <h2>شنو الوهمي في النسخة التجريبية</h2>
+        <p>مكتب المرقاب وفريقه وبيانات ترخيصه ومقالاته الثلاثة كلها نصوص مكتوبة للنسخة التجريبية. المكتب غير حقيقي وما فيه استشارة قانونية. والنسخة فيها وسم noindex وملف robots.txt يمنع الزحف، فما تظهر في Google. ولا يحتاج القالب إلى فهرسة النسخة التجريبية عشان تُقيّم.</p>
+        <p><a href="/portfolio/" class="inline-store-link">الرجوع إلى كل الأعمال</a></p>
+      </section>
+    </div>
+
+    <section class="container bottom-cta-section">
+      <CTA
+        lang="ar"
+        eyebrow="عندك مكتب محاماة في الكويت؟"
+        title="تبي موقع مثل هذا لمكتبك؟"
+        description="قول لي اسم المكتب ومجالات العمل، وأرسل لك شنو يشمل الموقع والسعر."
+        ctaText="اسأل عن القالب على واتساب"
+        whatsappMessage="السلام عليكم، شفت قالب موقع مكتب المحاماة في webinoo.online وأبي موقع مثله لمكتبي."
+      />
+    </section>
+  </main>
+
+  <Footer slot="footer" lang="ar" />
+</BaseLayout>
+
+<style>
+  .law-body { max-width: 1180px; padding-top: 40px; }
+  .law-body :global(.challenges-grid) { grid-template-columns: repeat(2, 1fr); }
+  .law-shot-title { font-size: 18px; margin: 28px 0 14px; color: var(--color-ink-primary, #292239); }
+  .law-shot-row { display: grid; grid-template-columns: 2fr 1fr; gap: 20px; align-items: start; margin-bottom: 12px; }
+  .law-shot { margin: 0; }
+  .law-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--color-border-subtle, #eee7f0); border-radius: 14px; box-shadow: 0 4px 14px rgba(41, 34, 57, 0.06); background: #fff; }
+  .law-shot-m img { max-width: 300px; margin-inline: auto; }
+  .law-shot figcaption { font-size: 13px; color: var(--color-ink-muted, #716b7a); margin-top: 8px; text-align: center; }
+  @media (max-width: 768px) {
+    .law-shot-row { grid-template-columns: 1fr; }
+    .law-body :global(.challenges-grid) { grid-template-columns: 1fr; }
+  }
+</style>

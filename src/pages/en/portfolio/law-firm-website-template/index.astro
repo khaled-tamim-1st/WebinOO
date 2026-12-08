@@ -1,0 +1,243 @@
+---
+import '@/styles/case-study.css';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Header from '@/components/layout/Header.astro';
+import Footer from '@/components/layout/Footer.astro';
+import Breadcrumbs from '@/components/common/Breadcrumbs.astro';
+import CTA from '@/components/common/CTA.astro';
+import { ArrowUpRight, ShieldCheck } from '@lucide/astro';
+
+const breadcrumbs = [
+  { label: "Home", href: "/en/" },
+  { label: "Portfolio & Case Studies", href: "/en/portfolio/" },
+  { label: "Law Firm Website Template" },
+];
+
+const pageSchema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://webinoo.online/en/portfolio/law-firm-website-template/#webpage",
+    "url": "https://webinoo.online/en/portfolio/law-firm-website-template/",
+    "name": "Law firm website template: 30 pages in Arabic and English",
+    "description": "A ready-built website template for law offices in Kuwait: 30 pages in Arabic and English, LegalService schema, hreflang sitemap. Open the live demo and click through every page.",
+    "inLanguage": "en",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "isPartOf": {
+      "@id": "https://webinoo.online/#website"
+    },
+    "about": {
+      "@type": "Thing",
+      "name": "Law firm website template for Kuwait"
+    }
+  }
+];
+---
+
+<BaseLayout
+  title="Law Firm Website Template for Kuwait: 30 Pages, Arabic and English | Webinoo"
+  description="A ready-built website template for law offices in Kuwait: 30 pages in Arabic and English, LegalService schema, hreflang sitemap. Open the live demo and click through every page."
+  lang="en"
+  schema={pageSchema}
+>
+  <Header slot="header" lang="en" />
+
+  <main class="clash-case-study law-template-page en-version">
+    <header class="case-hero">
+      <div class="container hero-container">
+        <Breadcrumbs items={breadcrumbs} />
+
+        <div class="hero-badges">
+          <span class="badge-pill badge-primary">Website template</span>
+          <span class="badge-pill badge-green">Arabic + English</span>
+          <span class="badge-pill badge-coral">Law offices in Kuwait</span>
+        </div>
+
+        <h1 class="hero-title">Law firm website template: 30 pages in Arabic and English</h1>
+        <p class="hero-lead">A complete website for a Kuwaiti law office, shown here with a fictional firm called Al Mirqab. Open the live demo and click through every page in both languages.</p>
+
+        <div class="hero-actions">
+          <a href="https://demo.webinoo.online/law/en/" target="_blank" rel="noopener" class="live-store-button">
+            <span>Open the live demo</span>
+            <ArrowUpRight size={18} />
+          </a>
+          <a href="https://demo.webinoo.online/law/" target="_blank" rel="noopener" class="inline-store-link">Open the Arabic version</a>
+        </div>
+
+        <div class="zero-ad-alert">
+          <div class="zero-ad-header">
+            <ShieldCheck size={22} class="alert-icon" />
+            <strong>Fictional firm. The demo is kept out of Google on purpose, so this page is the one to find and share.</strong>
+          </div>
+        </div>
+
+        <div class="bento-kpi-grid">
+          <div class="kpi-card highlight-card">
+            <div class="kpi-label">Pages</div>
+            <div class="kpi-value">30</div>
+            <div class="kpi-delta positive">15 pages per language</div>
+            <div class="kpi-sub">Home, about, team, services, insights and contact</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Languages</div>
+            <div class="kpi-value">AR + EN</div>
+            <div class="kpi-delta positive">Right-to-left Arabic and English</div>
+            <div class="kpi-sub">A language switcher on every page</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Structured data</div>
+            <div class="kpi-value">LegalService</div>
+            <div class="kpi-delta positive">JSON-LD on every page checked</div>
+            <div class="kpi-sub">Plus Article, FAQPage and BreadcrumbList where they apply</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Sitemap</div>
+            <div class="kpi-value">30 URLs</div>
+            <div class="kpi-delta positive">With hreflang alternates</div>
+            <div class="kpi-sub">Arabic and English versions linked to each other</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Lighthouse (mobile)</div>
+            <div class="kpi-value">100</div>
+            <div class="kpi-delta positive">Home page: accessibility and best practices</div>
+            <div class="kpi-sub">Performance 97 to 100 across three runs, Dec 8, 2026</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Mobile</div>
+            <div class="kpi-value">Call bar</div>
+            <div class="kpi-delta positive">Fixed call and booking buttons</div>
+            <div class="kpi-sub">Visible at the bottom of the phone screen</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="container law-body">
+      <section class="case-section" id="screenshots">
+        <div class="section-tag">Screenshots</div>
+        <h2>What the demo looks like</h2>
+        <p>Taken from the live demo on December 8, 2026. Each pair shows the desktop view and the phone view.</p>
+          <h3 class="law-shot-title">Home page</h3>
+          <div class="law-shot-row">
+            <figure class="law-shot law-shot-d">
+              <img src="/portfolio/law-template/en-home-d.webp" alt="Al Mirqab law firm demo, home page on desktop" width="1200" height="1250" decoding="async" />
+              <figcaption>Desktop</figcaption>
+            </figure>
+            <figure class="law-shot law-shot-m">
+              <img src="/portfolio/law-template/en-home-m.webp" alt="Al Mirqab law firm demo, home page on a phone" width="390" height="1400" decoding="async" />
+              <figcaption>Phone</figcaption>
+            </figure>
+          </div>
+          <h3 class="law-shot-title">Service page: Commercial & Corporate</h3>
+          <div class="law-shot-row">
+            <figure class="law-shot law-shot-d">
+              <img src="/portfolio/law-template/en-svc-d.webp" alt="Al Mirqab law firm demo, service page on desktop" width="1200" height="1083" decoding="async" />
+              <figcaption>Desktop</figcaption>
+            </figure>
+            <figure class="law-shot law-shot-m">
+              <img src="/portfolio/law-template/en-svc-m.webp" alt="Al Mirqab law firm demo, service page on a phone" width="390" height="1400" decoding="async" />
+              <figcaption>Phone</figcaption>
+            </figure>
+          </div>
+      </section>
+
+      <section class="case-section" id="included">
+        <div class="section-tag">What the template includes</div>
+        <h2>Pages, markup and search setup</h2>
+        <p>Everything below is in the live demo now and can be checked on its pages.</p>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Part</th><th>What is in it</th></tr></thead>
+            <tbody>
+                <tr><td><strong>Pages</strong></td><td>Home, About, Team, Services index, 6 service pages (commercial and corporate, company formation, real estate, arbitration, criminal, personal status), Insights index with 3 articles, and Contact. 15 pages in each language, 30 in total.</td></tr>
+                <tr><td><strong>Languages</strong></td><td>Arabic (right to left) at /law/ and English at /law/en/. Each page links to its other-language version.</td></tr>
+                <tr><td><strong>Structured data</strong></td><td>LegalService JSON-LD with services, opening hours and address. FAQPage on service pages. Article and BreadcrumbList on articles.</td></tr>
+                <tr><td><strong>Sitemap</strong></td><td>sitemap.xml lists all 30 URLs, each with hreflang alternates for Arabic and English.</td></tr>
+                <tr><td><strong>Page markup</strong></td><td>A canonical link, hreflang alternates and Open Graph tags on each page.</td></tr>
+                <tr><td><strong>Contact</strong></td><td>A contact page with an enquiry form (a demo form in this build), the firm phone and email, a booking button in the header, and a call bar on phones.</td></tr>
+                <tr><td><strong>Speed</strong></td><td>Static HTML pages, a self-hosted Cairo font, and no third-party scripts or outside requests on the home page.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="case-section" id="client-gets">
+        <div class="section-tag">What a client gets</div>
+        <h2>What changes when it becomes a real firm website</h2>
+        <div class="challenges-grid">
+            <div class="challenge-item">
+              <h4>1. The 30 pages, rewritten</h4>
+              <p>The firm name, practice areas, team and articles replace the demo text, in Arabic and English.</p>
+            </div>
+            <div class="challenge-item">
+              <h4>2. The firm brand</h4>
+              <p>Name, colors and contact details are set from one site configuration, so the design stays consistent on every page.</p>
+            </div>
+            <div class="challenge-item">
+              <h4>3. Launched to be found</h4>
+              <p>The demo noindex tag and the robots.txt block are removed on the firm domain. The sitemap goes to Google Search Console after launch.</p>
+            </div>
+            <div class="challenge-item">
+              <h4>4. A price based on scope</h4>
+              <p>The price depends on the number of pages and on how much content needs writing. Send a message for a quote.</p>
+            </div>
+        </div>
+      </section>
+
+      <section class="case-section" id="scores">
+        <div class="section-tag">Measured scores</div>
+        <h2>Lighthouse results, mobile</h2>
+        <p>Run on December 8, 2026 with Lighthouse 13.7.0, mobile settings, against the live demo. Scores change a little between runs.</p>
+        <div class="data-table-wrap">
+          <table class="data-table">
+            <thead><tr><th>Page</th><th>Category</th><th>Score</th></tr></thead>
+            <tbody>
+                <tr><td>Home page</td><td>Performance</td><td><strong>97 to 100 (three runs: 100, 100, 97)</strong></td></tr>
+                <tr><td>Home page</td><td>Accessibility</td><td><strong>100</strong></td></tr>
+                <tr><td>Home page</td><td>Best practices</td><td><strong>100</strong></td></tr>
+                <tr><td>Service page</td><td>Performance</td><td><strong>94 (three runs, layout shift 0.146)</strong></td></tr>
+                <tr><td>Service page</td><td>Accessibility and best practices</td><td><strong>100 and 100</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The SEO category scores lower on the demo (about 0.7) because the demo is set to noindex on purpose. A client site launched without that tag does not carry this penalty.</p>
+      </section>
+
+      <section class="case-section" id="fictional">
+        <div class="section-tag">About the demo</div>
+        <h2>What is fictional in the demo</h2>
+        <p>The firm Al Mirqab, its team, its license details and its three articles are placeholders written for the demo. They are not a real office and carry no legal advice. The demo has a noindex tag and a robots.txt that blocks crawling, so it does not appear in Google. Nothing in the demo needs to be indexed for the template to be judged.</p>
+        <p><a href="/en/portfolio/" class="inline-store-link">Back to all portfolio projects</a></p>
+      </section>
+    </div>
+
+    <section class="container bottom-cta-section">
+      <CTA
+        lang="en"
+        eyebrow="Law office in Kuwait?"
+        title="Want this for your firm?"
+        description="Tell me the firm name and the practice areas, and I will send back what the site would include and the price."
+        ctaText="Ask about this template on WhatsApp"
+        whatsappMessage="Hello, I saw the law firm website template on webinoo.online and I would like a website like it for my law office."
+      />
+    </section>
+  </main>
+
+  <Footer slot="footer" lang="en" />
+</BaseLayout>
+
+<style>
+  .law-body { max-width: 1180px; padding-top: 40px; }
+  .law-body :global(.challenges-grid) { grid-template-columns: repeat(2, 1fr); }
+  .law-shot-title { font-size: 18px; margin: 28px 0 14px; color: var(--color-ink-primary, #292239); }
+  .law-shot-row { display: grid; grid-template-columns: 2fr 1fr; gap: 20px; align-items: start; margin-bottom: 12px; }
+  .law-shot { margin: 0; }
+  .law-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--color-border-subtle, #eee7f0); border-radius: 14px; box-shadow: 0 4px 14px rgba(41, 34, 57, 0.06); background: #fff; }
+  .law-shot-m img { max-width: 300px; margin-inline: auto; }
+  .law-shot figcaption { font-size: 13px; color: var(--color-ink-muted, #716b7a); margin-top: 8px; text-align: center; }
+  @media (max-width: 768px) {
+    .law-shot-row { grid-template-columns: 1fr; }
+    .law-body :global(.challenges-grid) { grid-template-columns: 1fr; }
+  }
+</style>
