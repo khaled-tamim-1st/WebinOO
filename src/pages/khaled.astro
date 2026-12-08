@@ -3,7 +3,7 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import Header from '@/components/layout/Header.astro';
 import Footer from '@/components/layout/Footer.astro';
 import Profile from '@/components/khaled/Profile.astro';
-import { khaledProfile, khaledLinks } from '@/data/khaled-profile';
+import { khaledProfile, khaledLinks, khaledWhatsApp } from '@/data/khaled-profile';
 
 const copy = khaledProfile.ar;
 
@@ -26,8 +26,9 @@ const schema = {
   canonical="https://webinoo.online/khaled/"
   ogImage="https://webinoo.online/khaled/khaled-og.jpg"
   schema={schema}
+  whatsappNumber={khaledWhatsApp.number}
 >
   <Header slot="header" lang="ar" />
   <Profile copy={copy} />
-  <Footer slot="footer" lang="ar" />
+  <Footer slot="footer" lang="ar" whatsappNumber={khaledWhatsApp.number} phone={khaledWhatsApp.phone} />
 </BaseLayout>

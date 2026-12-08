@@ -4,10 +4,11 @@ import { getWhatsAppUrl } from '@/data/business';
 export interface Props {
   message?: string;
   lang?: 'ar' | 'en';
+  whatsappNumber?: string;
 }
 
-const { message, lang = 'ar' } = Astro.props;
-const whatsappHref = getWhatsAppUrl(message);
+const { message, lang = 'ar', whatsappNumber } = Astro.props;
+const whatsappHref = getWhatsAppUrl(message, whatsappNumber);
 const label = lang === 'ar' ? 'تواصل معنا مباشرة عبر واتساب' : 'Chat with us on WhatsApp';
 ---
 

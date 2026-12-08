@@ -1,6 +1,6 @@
 ---
 import { ArrowLeft, ArrowUpLeft } from '@lucide/astro';
-import { khaledLinks } from '@/data/khaled-profile';
+import { khaledLinks, khaledWhatsApp } from '@/data/khaled-profile';
 import { getWhatsAppUrl } from '@/data/business';
 import type { KhaledCopy } from '@/data/khaled-profile';
 
@@ -9,7 +9,7 @@ interface Props {
 }
 
 const { copy } = Astro.props;
-const contactHref = getWhatsAppUrl();
+const contactHref = getWhatsAppUrl(undefined, khaledWhatsApp.number);
 const [firstWord, ...restWords] = copy.hero.namePrimary.split(' ');
 const restName = restWords.join(' ');
 ---

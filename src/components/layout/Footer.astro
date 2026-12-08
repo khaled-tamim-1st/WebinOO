@@ -4,9 +4,11 @@ import { MapPin, Phone, Mail } from '@lucide/astro';
 
 export interface Props {
   lang?: 'ar' | 'en';
+  whatsappNumber?: string;
+  phone?: string;
 }
 
-const { lang = 'ar' } = Astro.props;
+const { lang = 'ar', whatsappNumber = business.whatsappNumber, phone = business.phone } = Astro.props;
 const year = new Date().getFullYear();
 const prefix = lang === 'ar' ? '' : '/en';
 ---
@@ -29,7 +31,7 @@ const prefix = lang === 'ar' ? '' : '/en';
         </div>
         <div class="nap-item">
           <Phone size={16} />
-          <a href={`https://wa.me/${business.whatsappNumber}`} target="_blank" rel="noopener noreferrer" dir="ltr">{business.phone} (WhatsApp)</a>
+          <a href={`https://wa.me/${whatsappNumber}`} target="_blank" rel="noopener noreferrer" dir="ltr">{phone} (WhatsApp)</a>
         </div>
         {business.email && (
           <div class="nap-item">

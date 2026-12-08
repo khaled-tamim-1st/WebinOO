@@ -257,3 +257,5 @@ export const khaledLinks = [
   { label: 'Facebook', href: 'https://www.facebook.com/khaled.ahmed.973188' },
   { label: 'Mostaql', href: 'https://mostaql.com/u/khaled_tamim_1' },
 ];
+
+export const khaledWhatsApp = { number: '201559646676', phone: '+20 155 964 6676' };

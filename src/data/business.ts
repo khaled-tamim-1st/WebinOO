@@ -117,8 +117,8 @@ export const business: BusinessConfig = {
 /**
  * Generates direct WhatsApp message URL with pre-filled greeting.
  */
-export function getWhatsAppUrl(customMessage?: string): string {
+export function getWhatsAppUrl(customMessage?: string, number?: string): string {
   const defaultMessage = 'السلام عليكم، أود معرفة المزيد عن خدمات webinOO للمواقع الإلكترونية وتحسين الظهور في Google.';
   const message = customMessage || defaultMessage;
-  return `https://wa.me/${business.whatsappNumber}?text=${encodeURIComponent(message)}`;
+  return `https://wa.me/${number ?? business.whatsappNumber}?text=${encodeURIComponent(message)}`;
 }
