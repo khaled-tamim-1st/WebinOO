@@ -564,18 +564,20 @@ export const enBlogPosts: EnBlogPost[] = [
   <li>An accredited commercial cleaning company for an office tower in Sharq.</li>
 </ul>
 
-<p>Their instinct is to <strong>open Google Search or Google Maps</strong> and type their specific requirement. If your business captures the top organic positions and Local 3-Pack rankings, you win the customer at the exact moment they are ready to purchase. For how map visibility works, see <a href="/en/services/local-seo-kuwait/">local SEO in Kuwait</a>. Contracting and maintenance companies can read the <a href="/en/industries/contracting-maintenance-websites/">sector page for contracting and maintenance websites</a>.</p>
+<p>Their instinct is to <strong>open Google Search or Google Maps</strong> and type their specific requirement. If your business captures the top organic positions and Local 3-Pack rankings, you win the customer at the exact moment they are ready to purchase. For how map visibility works, see <a href="/en/services/local-seo-kuwait/">local SEO in Kuwait</a>. Contracting and maintenance companies can read the <a href="/en/industries/contracting-maintenance-websites/">sector page for their industry</a>.</p>
 
 <hr />
 
 <h2>3. The Recommended 2026 Allocation Formula for Kuwait</h2>
 
-<p>Rather than treating SEO and paid ads as mutually exclusive, webinOO recommends a balanced, phased capital allocation. For budgeting the website side, see the <a href="/en/blog/website-cost-kuwait-2026/">website cost guide for Kuwait in 2026</a>:</p>
+<p>Rather than treating SEO and paid ads as mutually exclusive, webinOO recommends a balanced, phased capital allocation:</p>
 
 <ol>
   <li><strong>Months 1 to 3:</strong> Allocate 70% of your marketing spend to highly targeted paid ads for immediate cash flow, while dedicating 30% to technical website engineering and Local SEO architecture.</li>
   <li><strong>Months 4 to 6 and Beyond:</strong> As your organic search rankings mature, high-value organic inquiries will begin arriving daily. You can scale paid ad spend down to 40% or refocus those funds on new service expansion.</li>
 </ol>
+
+<p>For budgeting the website side, see the <a href="/en/blog/website-cost-kuwait-2026/">website cost guide for Kuwait in 2026</a>.</p>
 
 <hr />
 
