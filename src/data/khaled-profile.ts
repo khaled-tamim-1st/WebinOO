@@ -85,9 +85,9 @@ export const khaledProfile: Record<KhaledLang, KhaledCopy> = {
     dir: 'rtl',
     path: '/khaled/',
     altPath: '/en/khaled/',
-    title: 'خالد تميم | Khaled Tamim — أبني مواقع وأنظمة تجلب عملاء',
+    title: 'خالد تميم | Khaled Tamim - أبني مواقع وأنظمة تجلب عملاء',
     description:
-      'خالد تميم (Khaled Tamim)، مؤسس Webinoo وأعمل في تطوير الأعمال. أبني مواقع وأنظمة تجلب عملاء: أفهم طبيعة العمل أولًا، ثم أبني الحل المناسب — موقع سريع، وظهور في محركات البحث، وأدوات توفّر وقت الفريق.',
+      'خالد تميم (Khaled Tamim)، مؤسس Webinoo وأعمل في تطوير الأعمال. أبني مواقع وأنظمة تجلب عملاء: أفهم طبيعة العمل أولًا، ثم أبني الحل المناسب, موقع سريع، وظهور في محركات البحث، وأدوات توفّر وقت الفريق.',
     ogLocale: 'ar_KW',
     nav: {
       about: 'نبذة عني',
@@ -104,9 +104,9 @@ export const khaledProfile: Record<KhaledLang, KhaledCopy> = {
       primaryIsArabic: true,
       tagline: 'أبني مواقع وأنظمة تجلب عملاء',
       ghost: 'KHALED',
-      meta: 'مؤسس WebINOO · 2024 — الآن',
+      meta: 'مؤسس WebINOO · 2024 - الآن',
       scroll: 'انزل',
-      portraitAlt: 'خالد تميم — صورة شخصية ليلية',
+      portraitAlt: 'خالد تميم - صورة شخصية ليلية',
     },
     marquee: ['مواقع سريعة', 'ظهور في البحث', 'أنظمة توفّر وقت', 'تطوير أعمال', 'استفسارات حقيقية'],
     about: {
@@ -168,9 +168,9 @@ export const khaledProfile: Record<KhaledLang, KhaledCopy> = {
     dir: 'ltr',
     path: '/en/khaled/',
     altPath: '/khaled/',
-    title: 'Khaled Tamim | خالد تميم — Websites and systems that bring clients',
+    title: 'Khaled Tamim | خالد تميم - Websites and systems that bring clients',
     description:
-      'Khaled Tamim (خالد تميم), founder of Webinoo. I build websites and systems that bring clients: understand the business first, then build the solution — a fast site, visibility in search, and tools that save the team time.',
+      'Khaled Tamim (خالد تميم), founder of Webinoo. I build websites and systems that bring clients: understand the business first, then build the solution, a fast site, visibility in search, and tools that save the team time.',
     ogLocale: 'en_US',
     nav: {
       about: 'About',
@@ -187,9 +187,9 @@ export const khaledProfile: Record<KhaledLang, KhaledCopy> = {
       primaryIsArabic: false,
       tagline: 'I build websites and systems that bring clients',
       ghost: 'KHALED',
-      meta: 'Founder of WebINOO · 2024 — now',
+      meta: 'Founder of WebINOO · 2024 - now',
       scroll: 'Scroll',
-      portraitAlt: 'Khaled Tamim — night portrait',
+      portraitAlt: 'Khaled Tamim - night portrait',
     },
     marquee: ['Fast websites', 'Visibility in search', 'Systems that save time', 'Business development', 'Real enquiries'],
     about: {
