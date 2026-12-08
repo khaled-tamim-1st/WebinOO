@@ -44,7 +44,7 @@ const industrySchema = {
   },
 };
 
-const whatsappText = `Hello, I would like to consult on a specialized website for: ${industry.industryName} in Kuwait.`;
+const whatsappText = `Hello, I would like to consult on a specialized website for: ${industry.industryName}.`;
 const whatsappHref = getWhatsAppUrl(whatsappText);
 ---
 
@@ -77,7 +77,7 @@ const whatsappHref = getWhatsAppUrl(whatsappText);
     <!-- Market Overview & Pain Points -->
     <section class="container overview-section">
       <div class="overview-box">
-        <h2 class="overview-title">The Reality of {industry.industryName} in Kuwait</h2>
+        <h2 class="overview-title">The Reality of {industry.industryName}</h2>
         <p>{industry.marketOverview}</p>
       </div>
 
@@ -146,7 +146,7 @@ const whatsappHref = getWhatsAppUrl(whatsappText);
     <!-- Sector Specific CTA -->
     <CTA
       eyebrow="Dominate Your Sector in Kuwait"
-      title={`Ready to Launch Your ${industry.industryName} Website?`}
+      title={`Ready to Launch a Website for ${industry.industryName}?`}
       description="Get in touch today and we will prepare a comprehensive digital strategy tailored to drive qualified inquiries and sales in Kuwait."
       ctaText="Contact on WhatsApp"
       whatsappMessage={whatsappText}
