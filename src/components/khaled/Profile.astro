@@ -1,0 +1,283 @@
+---
+import { ArrowLeft, ArrowUpLeft } from '@lucide/astro';
+import { getWhatsAppUrl } from '@/data/business';
+import type { KhaledCopy } from '@/data/khaled-profile';
+
+interface Props {
+  copy: KhaledCopy;
+}
+
+const { copy } = Astro.props;
+const contactHref = getWhatsAppUrl();
+const [firstWord, ...restWords] = copy.hero.namePrimary.split(' ');
+const restName = restWords.join(' ');
+---
+
+<main id="khaled" dir={copy.dir}>
+  <section class="container hero kp-hero">
+    <div class="hero-grid">
+      <div class="reveal">
+        <div class="eyebrow">{copy.hero.meta}</div>
+        <h1>{firstWord} <em>{restName}</em></h1>
+        <p class="hero-copy">{copy.about.p1}</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href={contactHref} target="_blank" rel="noopener noreferrer">
+            {copy.cta.primary.label} <ArrowLeft size={17} />
+          </a>
+          <a class="button button-quiet" href="#about">{copy.nav.about}</a>
+        </div>
+        <div class="proofline">
+          {copy.about.facts.map((fact) => (
+            <span><i></i> {fact.v}</span>
+          ))}
+        </div>
+      </div>
+
+      <figure class="kp-portrait reveal delay-1">
+        <img
+          src="/khaled/khaled-portrait.webp"
+          width="1200"
+          height="1359"
+          alt={copy.hero.portraitAlt}
+          fetchpriority="high"
+          decoding="async"
+        />
+      </figure>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>
+        {copy.marquee.map((item) => (<>{item} <b>✳</b> </>))}
+      </span>
+      <span>
+        {copy.marquee.map((item) => (<>{item} <b>✳</b> </>))}
+      </span>
+    </div>
+  </div>
+
+  <section id="about" class="container section kp-about">
+    <div class="section-head">
+      <div class="eyebrow">{copy.about.label}</div>
+      <h2>{copy.about.lead}</h2>
+      <p>{copy.about.p2}</p>
+    </div>
+    <dl class="kp-facts">
+      {copy.about.facts.map((fact) => (
+        <div>
+          <dt>{fact.k}</dt>
+          <dd>{fact.v}</dd>
+        </div>
+      ))}
+    </dl>
+  </section>
+
+  <section class="section kp-approach">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">{copy.pin.label}</div>
+        <h2>{copy.nav.approach}</h2>
+      </div>
+      <ol class="kp-steps">
+        {copy.pin.steps.map((step) => (
+          <li>
+            <span class="kp-step-num">{step.num}</span>
+            <h3>{step.title}</h3>
+            <p>{step.text}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="kp-quote">
+    <div class="container">
+      <blockquote>{copy.street.quote}</blockquote>
+      <p>{copy.street.sub}</p>
+    </div>
+  </section>
+
+  <section id="contact" class="container section kp-contact">
+    <div class="eyebrow">{copy.cta.label}</div>
+    <h2>{copy.cta.title}</h2>
+    <div class="hero-actions kp-actions">
+      <a class="button button-primary" href={contactHref} target="_blank" rel="noopener noreferrer">
+        {copy.cta.primary.label} <ArrowLeft size={17} />
+      </a>
+      <a class="button button-quiet" href={copy.altPath}>
+        {copy.cta.secondary.label} <ArrowUpLeft size={16} />
+      </a>
+    </div>
+  </section>
+</main>
+
+<style>
+  .kp-hero {
+    padding-block: clamp(28px, 5vw, 56px) clamp(40px, 6vw, 72px);
+  }
+
+  .kp-hero h1 {
+    white-space: nowrap;
+    font-size: clamp(40px, 5.2vw, 68px);
+  }
+
+  .kp-hero h1 em {
+    font-style: normal;
+    color: var(--color-primary);
+  }
+
+  .kp-portrait {
+    margin: 0;
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+    background: var(--color-bg-card);
+  }
+
+  .kp-portrait img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: 50% 22%;
+  }
+
+  .kp-facts {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0;
+    margin: clamp(32px, 4vw, 48px) 0 0;
+    border-block-start: 1px solid var(--color-border-subtle);
+  }
+
+  .kp-facts > div {
+    padding: 22px 0 0;
+  }
+
+  .kp-facts dt {
+    font-size: 13px;
+    color: var(--color-ink-muted);
+    margin-bottom: 6px;
+  }
+
+  .kp-facts dd {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--color-ink-primary);
+  }
+
+  .kp-approach {
+    background: var(--color-bg-alt);
+  }
+
+  .kp-steps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .kp-steps li {
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-lg);
+    padding: clamp(22px, 3vw, 30px);
+  }
+
+  .kp-step-num {
+    display: block;
+    font-family: var(--font-latin);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: var(--color-primary);
+    margin-bottom: 10px;
+  }
+
+  .kp-steps h3 {
+    margin: 0 0 8px;
+    font-size: 19px;
+    color: var(--color-ink-primary);
+  }
+
+  .kp-steps p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.9;
+    color: var(--color-ink-muted);
+  }
+
+  .kp-quote {
+    padding-block: clamp(56px, 8vw, 96px);
+    text-align: center;
+    background: var(--color-primary-subtle);
+  }
+
+  .kp-quote blockquote {
+    margin: 0 auto;
+    max-width: 24ch;
+    font-size: clamp(24px, 3.4vw, 40px);
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: -0.03em;
+    color: var(--color-ink-primary);
+  }
+
+  .kp-quote p {
+    margin: 16px auto 0;
+    max-width: 40ch;
+    font-size: 16px;
+    line-height: 1.9;
+    color: var(--color-ink-muted);
+  }
+
+  .kp-contact {
+    text-align: center;
+  }
+
+  .kp-contact h2 {
+    max-width: 22ch;
+    margin: 14px auto 0;
+    font-size: clamp(28px, 3.6vw, 44px);
+    line-height: 1.35;
+    letter-spacing: -0.04em;
+    color: var(--color-ink-primary);
+  }
+
+  .kp-actions {
+    justify-content: center;
+    margin-top: 28px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    :global(.ticker-track) {
+      animation: none !important;
+    }
+
+    :global(.reveal) {
+      transition: none !important;
+      transform: none !important;
+      opacity: 1 !important;
+    }
+  }
+
+  @media (max-width: 900px) {
+    .kp-facts,
+    .kp-steps {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .kp-facts > div + div {
+      border-block-start: 1px solid var(--color-border-subtle);
+    }
+
+    .kp-facts > div {
+      padding-block: 18px;
+    }
+  }
+</style>

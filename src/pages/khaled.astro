@@ -1,0 +1,32 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Header from '@/components/layout/Header.astro';
+import Footer from '@/components/layout/Footer.astro';
+import Profile from '@/components/khaled/Profile.astro';
+import { khaledProfile } from '@/data/khaled-profile';
+
+const copy = khaledProfile.ar;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'خالد تميم',
+  alternateName: 'Khaled Tamim',
+  url: 'https://webinoo.online/khaled/',
+  jobTitle: 'مؤسس Webinoo',
+  worksFor: { '@type': 'Organization', name: 'Webinoo', url: 'https://webinoo.online/' },
+};
+---
+
+<BaseLayout
+  title={copy.title}
+  description={copy.description}
+  lang="ar"
+  canonical="https://webinoo.online/khaled/"
+  ogImage="https://webinoo.online/khaled/khaled-og.jpg"
+  schema={schema}
+>
+  <Header slot="header" lang="ar" />
+  <Profile copy={copy} />
+  <Footer slot="footer" lang="ar" />
+</BaseLayout>
