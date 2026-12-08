@@ -9,7 +9,7 @@ interface Props {
 }
 
 const { copy } = Astro.props;
-const contactHref = getWhatsAppUrl(undefined, khaledWhatsApp.number);
+const contactHref = getWhatsAppUrl(khaledWhatsApp.message[copy.dir === 'rtl' ? 'ar' : 'en'], khaledWhatsApp.number);
 const [firstWord, ...restWords] = copy.hero.namePrimary.split(' ');
 const restName = restWords.join(' ');
 ---

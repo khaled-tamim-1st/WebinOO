@@ -14,6 +14,7 @@ export interface Props {
   lang?: SupportedLanguage;
   robots?: string;
   whatsappNumber?: string;
+  whatsappMessage?: string;
 }
 
 const url = Astro.url;
@@ -164,6 +165,6 @@ const finalSchema = [...baseSchema, ...customSchema];
       <slot />
       <slot name="footer" />
     </div>
-    <FloatingWhatsApp lang={lang} whatsappNumber={Astro.props.whatsappNumber} />
+    <FloatingWhatsApp lang={lang} whatsappNumber={Astro.props.whatsappNumber} message={Astro.props.whatsappMessage} />
   </body>
 </html>

@@ -27,8 +27,9 @@ const schema = {
   ogImage="https://webinoo.online/khaled/khaled-og.jpg"
   schema={schema}
   whatsappNumber={khaledWhatsApp.number}
+  whatsappMessage={khaledWhatsApp.message.en}
 >
   <Header slot="header" lang="en" />
   <Profile copy={copy} />
-  <Footer slot="footer" lang="en" whatsappNumber={khaledWhatsApp.number} phone={khaledWhatsApp.phone} />
+  <Footer slot="footer" lang="en" whatsappNumber={khaledWhatsApp.number} phone={khaledWhatsApp.phone} whatsappMessage={khaledWhatsApp.message.en} />
 </BaseLayout>

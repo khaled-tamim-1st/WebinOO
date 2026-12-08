@@ -258,4 +258,11 @@ export const khaledLinks = [
   { label: 'Mostaql', href: 'https://mostaql.com/u/khaled_tamim_1' },
 ];
 
-export const khaledWhatsApp = { number: '201559646676', phone: '+20 155 964 6676' };
+export const khaledWhatsApp = {
+  number: '201559646676',
+  phone: '+20 155 964 6676',
+  message: {
+    ar: 'أهلاً خالد، وصلت لصفحتك الشخصية وعايز أتكلم معاك.',
+    en: 'Hi Khaled, I found your profile page and would like to talk.',
+  },
+};
