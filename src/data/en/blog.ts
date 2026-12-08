@@ -426,7 +426,7 @@ export const enBlogPosts: EnBlogPost[] = [
 
 <p>Today's Kuwaiti patient no longer relies solely on word-of-mouth recommendations. When considering a major medical procedure, patients immediately turn to their smartphones: researching doctor qualifications, examining verified clinical outcomes, reviewing clinic accreditations, and checking consultation availability.</p>
 
-<p>If your clinic's website is outdated, slow, or poorly structured on mobile, patients will immediately navigate to the next competing medical practice in Google search.</p>
+<p>If your clinic's website is outdated, slow, or poorly structured on mobile, patients will immediately navigate to the next competing medical practice in Google search. Industry-specific guidance is on the <a href="/en/industries/clinics-medical-websites/">web design for medical clinics</a> page.</p>
 
 <hr />
 
@@ -444,7 +444,7 @@ export const enBlogPosts: EnBlogPost[] = [
 
 <h2>2. Medical SEO Architecture: Dedicated Procedure Subpages</h2>
 
-<p>A common strategic error made by clinics in Kuwait is consolidating all medical procedures onto a single generic "Services" page. This makes it impossible to rank for high-intent medical queries.</p>
+<p>A common strategic error made by clinics in Kuwait is consolidating all medical procedures onto a single generic "Services" page. This makes it impossible to rank for high-intent medical queries. For the search side, see <a href="/en/services/seo-kuwait/">SEO in Kuwait</a>.</p>
 
 <p>To dominate Google search in Kuwait, your website must deploy <strong>dedicated landing pages for each major clinical procedure</strong>:</p>
 
@@ -473,7 +473,9 @@ export const enBlogPosts: EnBlogPost[] = [
 
 <h2>How webinOO Accelerates Clinic Growth</h2>
 
-<p>At <strong>webinOO</strong>, we build bespoke, high-performance web applications for specialized clinics and medical practices in Kuwait. We implement clean, calming healthcare aesthetics, embed <code>MedicalBusiness</code> Schema markup, and optimize your local search authority across all Kuwait governorates.</p>
+<p>At <strong>webinOO</strong>, we build bespoke, high-performance web applications for specialized clinics and medical practices in Kuwait. We implement clean, calming healthcare aesthetics, embed <code>MedicalBusiness</code> Schema markup, and optimize your <a href="/en/services/local-seo-kuwait/">local search authority</a> across all Kuwait governorates. Site builds are covered under <a href="/en/services/web-design-kuwait/">corporate web design in Kuwait</a>, and you can reach out through the <a href="/en/contact/">contact page</a>.</p>
+
+<p>Related guides: <a href="/en/blog/local-seo-google-maps-kuwait/">improving your Google Maps profile in Kuwait</a>, <a href="/en/blog/service-area-google-business-profile-kuwait/">Google Business Profile with a service area</a> and <a href="/en/blog/geo-ai-search-future-kuwait/">GEO and AI search visibility in Kuwait</a>.</p>
 `
   },
   {
