@@ -494,7 +494,7 @@ export const enBlogPosts: EnBlogPost[] = [
 
 <p>However, with ad auctions becoming hyper-competitive across Kuwait, businesses are experiencing sharp inflation in Cost Per Click (CPC) and Cost Per Mille (CPM). The painful reality of paid advertising is immediate: the exact moment you pause your daily ad budget, incoming phone calls and qualified sales leads cease entirely.</p>
 
-<p>This is where <strong>Search Engine Optimization (SEO)</strong> and <strong>Local Map Authority</strong> become critical. Organic search functions as a compounding marketing asset that generates high-intent, qualified leads 24/7 without paying Google or Meta for every individual click.</p>
+<p>This is where <strong>Search Engine Optimization (SEO)</strong> and <strong>Local Map Authority</strong> become critical. Organic search functions as a compounding marketing asset that generates high-intent, qualified leads 24/7 without paying Google or Meta for every individual click. Service details are on the <a href="/en/services/seo-kuwait/">SEO in Kuwait</a> page.</p>
 
 <p>Where should you allocate your marketing budget in 2026? What is the ideal growth formula for businesses in Kuwait?</p>
 
@@ -564,13 +564,13 @@ export const enBlogPosts: EnBlogPost[] = [
   <li>An accredited commercial cleaning company for an office tower in Sharq.</li>
 </ul>
 
-<p>Their instinct is to <strong>open Google Search or Google Maps</strong> and type their specific requirement. If your business captures the top organic positions and Local 3-Pack rankings, you win the customer at the exact moment they are ready to purchase.</p>
+<p>Their instinct is to <strong>open Google Search or Google Maps</strong> and type their specific requirement. If your business captures the top organic positions and Local 3-Pack rankings, you win the customer at the exact moment they are ready to purchase. For how map visibility works, see <a href="/en/services/local-seo-kuwait/">local SEO in Kuwait</a>. Contracting and maintenance companies can read the <a href="/en/industries/contracting-maintenance-websites/">sector page for contracting and maintenance websites</a>.</p>
 
 <hr />
 
 <h2>3. The Recommended 2026 Allocation Formula for Kuwait</h2>
 
-<p>Rather than treating SEO and paid ads as mutually exclusive, webinOO recommends a balanced, phased capital allocation:</p>
+<p>Rather than treating SEO and paid ads as mutually exclusive, webinOO recommends a balanced, phased capital allocation. For budgeting the website side, see the <a href="/en/blog/website-cost-kuwait-2026/">website cost guide for Kuwait in 2026</a>:</p>
 
 <ol>
   <li><strong>Months 1 to 3:</strong> Allocate 70% of your marketing spend to highly targeted paid ads for immediate cash flow, while dedicating 30% to technical website engineering and Local SEO architecture.</li>
@@ -581,7 +581,7 @@ export const enBlogPosts: EnBlogPost[] = [
 
 <h2>The Bottom Line: Renting vs. Owning Digital Real Estate</h2>
 
-<p>Paid advertising is like renting an apartment: you pay rent to live there, and if you stop paying, you are out on the street. <strong>SEO is like building and owning your commercial property.</strong> It requires upfront discipline and strategic execution, but it establishes a permanent, appreciating asset that pays dividends for years to come.</p>
+<p>Paid advertising is like renting an apartment: you pay rent to live there, and if you stop paying, you are out on the street. <strong>SEO is like building and owning your commercial property.</strong> It requires upfront discipline and strategic execution, but it establishes a permanent, appreciating asset that pays dividends for years to come. For the site itself, see <a href="/en/services/web-design-kuwait/">web design services in Kuwait</a>. Packages are listed on the <a href="/en/pricing/">pricing page</a>.</p>
 `
   },
   {
