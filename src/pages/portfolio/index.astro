@@ -230,6 +230,11 @@ const projects = [
     gap: 28px;
     margin-bottom: 70px;
   }
+  @media (min-width: 769px) and (max-width: 1063px) {
+    .projects-grid > .project-card:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+    }
+  }
   .project-card {
     background: var(--color-bg-card, #fffefa);
     border: 1px solid var(--color-border-subtle, #eee7f0);
