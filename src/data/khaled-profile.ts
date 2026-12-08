@@ -272,4 +272,10 @@ export const khaledSameAs = [
   'https://dev.to/khaledtamim',
   'https://hashnode.com/@khaledtamim',
   'https://www.producthunt.com/@khaledtamim',
+  'https://stackoverflow.com/users/33364602/khaled-tamim',
+  'https://codepen.io/khaledtamim',
+  'https://www.quora.com/profile/Khaled-Tamim-9',
+  'https://www.crunchbase.com/person/khaled-tamim-2474',
+  'https://www.upwork.com/freelancers/~015c31b76f4c00d2fa',
+  'https://gravatar.com/serenenacho1b24144853',
 ];
