@@ -253,6 +253,6 @@ export const khaledLinks = [
   { label: 'Threads', href: 'https://www.threads.net/@khaled_tamim_1k' },
   { label: 'GitHub', href: 'https://github.com/khaled-tamim-1st' },
   { label: 'X (Twitter)', href: 'https://x.com/khaled_tamim_1k' },
-  { label: 'Facebook', href: 'https://www.facebook.com/khaled.tamim.1k' },
+  { label: 'Facebook', href: 'https://www.facebook.com/khaled.ahmed.973188' },
   { label: 'Mostaql', href: 'https://mostaql.com/u/khaled_tamim_1' },
 ];
