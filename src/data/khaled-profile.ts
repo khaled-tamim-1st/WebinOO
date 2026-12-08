@@ -251,6 +251,7 @@ export const khaledProfile: Record<KhaledLang, KhaledCopy> = {
 export const khaledLinks = [
   { label: 'Instagram', href: 'https://www.instagram.com/khaled_tamim_1k' },
   { label: 'Threads', href: 'https://www.threads.net/@khaled_tamim_1k' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/khaled-tamim-05530037b' },
   { label: 'GitHub', href: 'https://github.com/khaled-tamim-1st' },
   { label: 'X (Twitter)', href: 'https://x.com/khaled_tamim_1k' },
   { label: 'Facebook', href: 'https://www.facebook.com/khaled.ahmed.973188' },
