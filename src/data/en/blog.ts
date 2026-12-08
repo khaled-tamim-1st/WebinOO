@@ -95,7 +95,7 @@ export const enBlogPosts: EnBlogPost[] = [
 
 <h2>2. Tier Two: Corporate Multi-Page SEO Website (500 – 1,200 KWD)</h2>
 
-<p>This is the definitive choice for established companies in Kuwait—including general contracting firms, corporate law practices, specialized medical clinics, engineering consultancies, and interior design ateliers. The scope of this tier is covered under <a href="/en/services/web-design-kuwait/">corporate web design in Kuwait</a>, and sector pages are available for <a href="/en/industries/contracting-maintenance-websites/">contracting companies</a>, <a href="/en/industries/clinics-medical-websites/">medical clinics</a> and <a href="/en/industries/restaurants-cafes-websites/">restaurants and cafes</a>.</p>
+<p>This is the definitive choice for established companies in Kuwait—including general contracting firms, corporate law practices, specialized medical clinics, engineering consultancies, and interior design ateliers. The scope of this tier is covered under <a href="/en/services/web-design-kuwait/">corporate web design in Kuwait</a>, and there are sector pages for <a href="/en/industries/contracting-maintenance-websites/">contracting companies</a> and <a href="/en/industries/clinics-medical-websites/">medical clinics</a>.</p>
 
 <p>Here, the website is not merely an online brochure; it operates as an <strong>automated client acquisition engine</strong> built to win <a href="/en/services/seo-kuwait/">organic search rankings on Google</a>.</p>
 
@@ -119,6 +119,8 @@ export const enBlogPosts: EnBlogPost[] = [
   <li><strong>Logistics and Governorate Delivery Rates:</strong> Dynamic delivery fee calculations customized for Kuwait's 6 governorates (Capital, Hawally, Farwaniya, Ahmadi, Jahra, Mubarak Al-Kabeer).</li>
   <li><strong>Sub-Second Checkout Velocity:</strong> Kuwaiti shoppers abandon carts rapidly if payment screens take more than a few seconds to load. Modern architecture ensures single-tap Apple Pay checkouts.</li>
 </ol>
+
+<p>Restaurants and cafes that take direct orders can also read the sector page on <a href="/en/industries/restaurants-cafes-websites/">web design for restaurants and cafes</a>.</p>
 
 <hr />
 
