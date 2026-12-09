@@ -106,7 +106,7 @@ export const khaledProfile: Record<KhaledLang, KhaledCopy> = {
       ghost: 'KHALED',
       meta: 'مؤسس WebINOO · 2024 - الآن',
       scroll: 'انزل',
-      portraitAlt: 'خالد تميم - صورة شخصية ليلية',
+      portraitAlt: 'خالد تميم - صورة شخصية',
     },
     marquee: ['مواقع سريعة', 'ظهور في البحث', 'أنظمة توفّر وقت', 'تطوير أعمال', 'استفسارات حقيقية'],
     about: {
@@ -189,7 +189,7 @@ export const khaledProfile: Record<KhaledLang, KhaledCopy> = {
       ghost: 'KHALED',
       meta: 'Founder of WebINOO · 2024 - now',
       scroll: 'Scroll',
-      portraitAlt: 'Khaled Tamim - night portrait',
+      portraitAlt: 'Khaled Tamim - portrait',
     },
     marquee: ['Fast websites', 'Visibility in search', 'Systems that save time', 'Business development', 'Real enquiries'],
     about: {
