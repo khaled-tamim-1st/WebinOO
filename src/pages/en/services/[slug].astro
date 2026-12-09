@@ -6,7 +6,7 @@ import Breadcrumbs from '@/components/common/Breadcrumbs.astro';
 import FAQ from '@/components/common/FAQ.astro';
 import CTA from '@/components/common/CTA.astro';
 import { enServices, type EnService } from '@/data/en/services';
-import { getWhatsAppUrl } from '@/data/business';
+import { business, getWhatsAppUrl } from '@/data/business';
 import { ArrowRight, Check, CircleAlert, Sparkles } from '@lucide/astro';
 
 export function getStaticPaths() {
@@ -39,10 +39,10 @@ const serviceSchema = {
   provider: {
     '@id': `${siteBase}/#organization`,
   },
-  areaServed: {
-    '@type': 'Country',
-    name: 'Kuwait',
-  },
+  areaServed: business.areasServed.map((area) => ({
+    '@type': 'AdministrativeArea',
+    name: area,
+  })),
 };
 
 const whatsappText = `Hello, I would like to inquire about ${service.shortTitle} in Kuwait.`;

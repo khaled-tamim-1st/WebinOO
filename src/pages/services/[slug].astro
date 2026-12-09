@@ -7,7 +7,7 @@ import FAQ from '@/components/common/FAQ.astro';
 import CTA from '@/components/common/CTA.astro';
 import { getCollection, render } from 'astro:content';
 import type { CollectionEntry } from 'astro:content';
-import { getWhatsAppUrl } from '@/data/business';
+import { business, getWhatsAppUrl } from '@/data/business';
 import { ArrowLeft, Check, CircleAlert, Sparkles } from '@lucide/astro';
 
 export async function getStaticPaths() {
@@ -42,10 +42,10 @@ const serviceSchema = {
   provider: {
     '@id': `${siteBase}/#organization`,
   },
-  areaServed: {
-    '@type': 'Country',
-    name: 'الكويت',
-  },
+  areaServed: business.areasServed.map((area) => ({
+    '@type': 'AdministrativeArea',
+    name: area,
+  })),
 };
 
 const whatsappText = `السلام عليكم، أود الاستفسار عن خدمة: ${service.data.shortTitle} في الكويت.`;
