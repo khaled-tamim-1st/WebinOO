@@ -9,6 +9,7 @@ export interface Props {
   title?: string;
   description?: string;
   ogImage?: string;
+  ogImageAlt?: string;
   canonical?: string;
   schema?: Record<string, any> | Array<Record<string, any>>;
   lang?: SupportedLanguage;
@@ -32,6 +33,7 @@ const description = Astro.props.description || (lang === 'ar'
   : business.description.en);
 
 const ogImage = Astro.props.ogImage || `${siteBase}/og-image.jpg`;
+const ogImageAlt = Astro.props.ogImageAlt || title;
 
 // Canonical and hreflang resolution
 const currentPath = url.pathname.replace(/^\/en(?=\/|$)/, '').replace(/\/$/, '') || '/';
@@ -130,7 +132,7 @@ const finalSchema = [...baseSchema, ...customSchema];
     <meta property="og:image:secure_url" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={title} />
+    <meta property="og:image:alt" content={ogImageAlt} />
     <meta property="og:locale" content={lang === 'ar' ? 'ar_KW' : 'en_US'} />
 
     <!-- Twitter Card -->
