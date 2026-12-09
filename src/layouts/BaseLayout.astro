@@ -10,6 +10,8 @@ export interface Props {
   description?: string;
   ogImage?: string;
   ogImageAlt?: string;
+  ogImageWidth?: number;
+  ogImageHeight?: number;
   canonical?: string;
   schema?: Record<string, any> | Array<Record<string, any>>;
   lang?: SupportedLanguage;
@@ -34,6 +36,8 @@ const description = Astro.props.description || (lang === 'ar'
 
 const ogImage = Astro.props.ogImage || `${siteBase}/og-image.jpg`;
 const ogImageAlt = Astro.props.ogImageAlt || title;
+const ogImageWidth = Astro.props.ogImageWidth || 1200;
+const ogImageHeight = Astro.props.ogImageHeight || 630;
 
 // Canonical and hreflang resolution
 const currentPath = url.pathname.replace(/^\/en(?=\/|$)/, '').replace(/\/$/, '') || '/';
@@ -130,8 +134,8 @@ const finalSchema = [...baseSchema, ...customSchema];
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:secure_url" content={ogImage} />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image:width" content={String(ogImageWidth)} />
+    <meta property="og:image:height" content={String(ogImageHeight)} />
     <meta property="og:image:alt" content={ogImageAlt} />
     <meta property="og:locale" content={lang === 'ar' ? 'ar_KW' : 'en_US'} />
 
