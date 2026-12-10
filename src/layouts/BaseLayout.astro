@@ -4,6 +4,7 @@ import { getLangFromUrl, getDirFromLang } from '@/i18n/utils';
 import type { SupportedLanguage } from '@/i18n/utils';
 import { business } from '@/data/business';
 import FloatingWhatsApp from '@/components/layout/FloatingWhatsApp.astro';
+import { getAlternateLinks } from '@/lib/hreflang';
 
 export interface Props {
   title?: string;
@@ -40,10 +41,8 @@ const ogImageWidth = Astro.props.ogImageWidth || 1200;
 const ogImageHeight = Astro.props.ogImageHeight || 630;
 
 // Canonical and hreflang resolution
-const currentPath = url.pathname.replace(/^\/en(?=\/|$)/, '').replace(/\/$/, '') || '/';
 const canonicalURL = Astro.props.canonical || new URL(url.pathname, siteBase).href;
-const arURL = new URL(currentPath === '/' ? '/' : `${currentPath}/`, siteBase).href;
-const enURL = new URL(currentPath === '/' ? '/en/' : `/en${currentPath}/`, siteBase).href;
+const alternateLinks = await getAlternateLinks(url.pathname, siteBase);
 
 // Base Organization & LocalBusiness JSON-LD schema
 const baseSchema = [
@@ -113,9 +112,9 @@ const finalSchema = [...baseSchema, ...customSchema];
 
     <!-- Canonical & Hreflang -->
     <link rel="canonical" href={canonicalURL} />
-    <link rel="alternate" hreflang="ar" href={arURL} />
-    <link rel="alternate" hreflang="en" href={enURL} />
-    <link rel="alternate" hreflang="x-default" href={arURL} />
+    {alternateLinks.map((alternate) => (
+      <link rel="alternate" hreflang={alternate.hreflang} href={alternate.href} />
+    ))}
     <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Context" />
 
     <!-- Favicon (Google, iOS, Android, Desktop) -->
