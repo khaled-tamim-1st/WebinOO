@@ -1,6 +1,18 @@
 ---
+# SOURCE FRESHNESS, note for editors only. YAML comments never reach the page.
+# Sources read 10 December 2026. Recheck these before any substantial edit:
+# 1. Core Web Vitals thresholds (2.5s, 200ms, 0.1) in the three-numbers section.
+#    The metrics have been revised before, including the change from first input
+#    delay to interaction to paint. Recheck https://web.dev/articles/vitals
+# 2. The mobile-first indexing statement in the same section, that Google uses
+#    the mobile version of a site's content, crawled with the smartphone agent,
+#    for indexing and ranking. Google has been consolidating that documentation.
+#    Recheck https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing
+# Lower risk, worth a glance: Search Essentials, and the Page indexing report and
+# URL Inspection naming. https://developers.google.com/search/docs/essentials
+# The English companion post carries the same four claims and needs the same edit.
 title: "كيف أختار شركة تصميم مواقع في الكويت؟ قائمة قبل التعاقد وقبل ما تدفع | webinOO"
-description: "دليل لاختيار شركة تصميم مواقع في الكويت: أسئلة قبل التعاقد على ملكية الدومين ونطاق العمل والنسخة العربية، وأرقام تطلبها قبل ما تدفع عن السرعة والجوال والفهرسة، وقائمة تسليم بعد الإطلاق."
+description: "دليل اختيار شركة تصميم مواقع في الكويت: ملكية الدومين ونطاق العمل والنسخة العربية قبل التعاقد، والأرقام التي تطلبها قبل ما تدفع، وقائمة تسليم بعد الإطلاق."
 h1: "كيف أختار شركة تصميم مواقع في الكويت: قائمة عملية قبل التعاقد وقبل ما تدفع"
 pubDate: 2026-12-10
 author: "webinOO"
@@ -81,7 +93,7 @@ image: "/blog/before-you-hire-a-web-developer-kuwait-ar.png"
 
 **السرعة.** معايير Google معروفة: أكبر عنصر في الصفحة يجب أن يظهر خلال 2.5 ثانية، والاستجابة للتفاعل خلال 200 مللي ثانية، وألا يتزحزح التصميم أكثر من 0.1. التعريفات والحدود في [صفحة Web Vitals من web.dev](https://web.dev/articles/vitals).
 
-**الجوال.** توثق Google في [صفحة الفهرسة عبر الجوال](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing) أنها تستخدم نسخة الجوال من محتوى الموقع، وتزحف إليها بوكيل الهاتف الذكي، للفهرسة والترتيب. تصميم يعمل على الكمبيوتر فقط يُحكم عليه من شاشة كثير من عملائك لا يستخدمها.
+**الجوال.** توثق Google في [صفحة الفهرسة عبر الجوال](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing) أنها تستخدم نسخة الجوال من محتوى الموقع، وتزحف إليها بوكيل الهاتف الذكي، للفهرسة والترتيب. تصميم يعمل على الكمبيوتر فقط يُحكم عليه من شاشة لا يستخدمها كثير من عملائك.
 
 **الفهرسة.** تذكر Google في [أساسيات البحث](https://developers.google.com/search/docs/essentials) أن الظهور في نتائج البحث لا يكلف مالاً. والفحص هو نتيجة "فحص عنوان URL" للصفحة نفسها، أو تقرير "فهرسة الصفحات" في Search Console، الذي يعرض العناوين المفهرسة وغير المفهرسة وسبب ذلك. إذا لم يظهر الموقع في Google بعد شهر، اطلب هذا التقرير بدلاً من شرح.
 
@@ -129,3 +141,4 @@ webinOO عمل مستقل في الكويت يغطي تصميم المواقع،
 - Search Console Help، "Page indexing report": [support.google.com/webmasters/answer/7440203](https://support.google.com/webmasters/answer/7440203)
 
 قرئت المصادر الأربعة في 10 ديسمبر 2026.
+
