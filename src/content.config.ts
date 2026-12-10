@@ -92,6 +92,7 @@ const blogCollection = defineCollection({
     tags: z.array(z.string()),
     targetKeyword: z.string(),
     readTimeMinutes: z.number().default(5),
+    image: z.string().optional(),
     lang: z.enum(['ar', 'en']).default('ar'),
   }),
 });

@@ -81,6 +81,7 @@ const articleSchema = {
     },
   },
   keywords: post.data.tags.join(', '),
+  ...(post.data.image ? { image: [`${siteBase}${post.data.image}`] } : {}),
 };
 ---
 
@@ -88,6 +89,10 @@ const articleSchema = {
   title={post.data.title}
   description={post.data.description}
   schema={articleSchema}
+  ogImage={post.data.image ? `${siteBase}${post.data.image}` : undefined}
+  ogImageAlt={post.data.image ? post.data.h1 : undefined}
+  ogImageWidth={post.data.image ? 1200 : undefined}
+  ogImageHeight={post.data.image ? 630 : undefined}
 >
   <Header />
 
@@ -146,6 +151,19 @@ const articleSchema = {
       <!-- Main Content Column -->
       <article class="article-main-col">
         <div class="article-card-main">
+          {post.data.image && (
+            <figure class="article-featured">
+              <img
+                src={post.data.image}
+                alt={post.data.h1}
+                width="1200"
+                height="630"
+                loading="eager"
+                decoding="async"
+              />
+            </figure>
+          )}
+
           <!-- In-Article Quick TOC on mobile/tablet -->
           <nav class="in-article-toc" aria-label="فهرس المقال">
             <div class="toc-header">
@@ -361,6 +379,18 @@ const articleSchema = {
 </BaseLayout>
 
 <style>
+  .article-featured {
+    margin: 0 0 var(--space-8);
+  }
+
+  .article-featured img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-lg, 12px);
+    border: 1px solid var(--color-border, #e5e0ea);
+  }
+
   /* Reading Progress Bar */
   .reading-progress {
     position: fixed;
