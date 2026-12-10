@@ -860,7 +860,7 @@ export const enBlogPosts: EnBlogPost[] = [
     category: 'Kuwait Web Design',
     tags: ['Hiring a Web Developer', 'Web Design Kuwait', 'Website Project', 'Domain Ownership', 'Website Handover'],
     targetKeyword: 'before you hire a web developer in kuwait',
-    readTimeMinutes: 7,
+    readTimeMinutes: 5,
     image: '/blog/before-you-hire-a-web-developer-kuwait.png',
     contentHtml: `
 <p>Most small businesses in Kuwait that end up with a website they cannot use did not have a design problem. They had a decision problem: nobody wrote down what the site was supposed to do, so every later choice was made by whoever was available that week.</p>
@@ -877,7 +877,7 @@ export const enBlogPosts: EnBlogPost[] = [
 
 <p>A site that generates calls nobody answers is worse than no site: the customer calls once, gets nothing, and does not call again. Before launch, agree who receives the messages, in which hours, and what happens on a Friday.</p>
 
-<p>This sounds obvious. It is the single most common reason a new site produces no results.</p>
+<p>This sounds obvious. It is one of the most common reasons a new site produces no results.</p>
 
 <h2>3. Put the business details in one document</h2>
 
@@ -905,9 +905,9 @@ export const enBlogPosts: EnBlogPost[] = [
 
 <p>Google's Core Web Vitals set the speed targets: the largest content element should appear within 2.5 seconds, interaction should respond within 200 milliseconds, and the layout should not shift more than 0.1. The definitions and thresholds are on the <a href="https://web.dev/articles/vitals" rel="noopener" target="_blank">web.dev page on Core Web Vitals</a>. Open the site on a phone on mobile data, not office wifi.</p>
 
-<p>Mobile is not optional for a different reason. Google's documentation states that it uses the mobile version of a site's content, crawled with the smartphone agent, for indexing and ranking. A desktop-only layout is therefore judged on a screen most of your customers never use.</p>
+<p>Mobile matters for a different reason. Google's documentation states that it uses the mobile version of a site's content, crawled with the smartphone agent, for indexing and ranking. A desktop-only layout is therefore judged on a screen most of your customers never use.</p>
 
-<p>On indexing, Google states in its <a href="https://developers.google.com/search/docs/essentials" rel="noopener" target="_blank">Search Essentials</a> that appearing in search results costs no money. The check is the Page indexing report in Search Console, which lists which addresses are indexed and which are not, and why. If the site is not in Google after a month, ask for that report rather than an explanation.</p>
+<p>On indexing, Google states in its <a href="https://developers.google.com/search/docs/essentials" rel="noopener" target="_blank">Search Essentials</a> that appearing in search results costs no money. The check is the URL Inspection result for the page itself, or the Page indexing report in Search Console, which lists which addresses are indexed and which are not, and why. If the site is not in Google after a month, ask for that rather than an explanation.</p>
 
 <h2>7. Put ownership and maintenance in writing</h2>
 
