@@ -9,6 +9,7 @@ export interface EnBlogPost {
   tags: string[];
   targetKeyword: string;
   readTimeMinutes: number;
+  image?: string;
   contentHtml: string;
 }
 
@@ -774,6 +775,79 @@ export const enBlogPosts: EnBlogPost[] = [
 <h2>If you want your profile reviewed</h2>
 
 <p>A profile can be checked against the points above. Service details are on the <a href="/en/services/local-seo-kuwait/">local SEO</a> page.</p>
+`
+  },
+  {
+    slug: 'why-ai-answers-cite-one-page-not-another',
+    title: 'Why an AI Answer Quotes One Page and Not Another | webinOO',
+    description: 'The two gates between your page and an AI answer: being fetched, then being quotable. What Google and OpenAI say, and what the citation research measured.',
+    h1: 'Why an AI Answer Quotes One Page and Not Another',
+    pubDate: new Date('2026-12-10'),
+    author: 'webinOO',
+    category: 'AI Search',
+    tags: ['AI Search', 'GEO', 'AI Overviews', 'ChatGPT Search', 'Content Structure'],
+    targetKeyword: 'why ai answers quote one page not another',
+    readTimeMinutes: 5,
+    image: '/blog/why-ai-answers-cite-one-page-not-another.png',
+    contentHtml: `
+<p>Ask an assistant a question about a service you sell, and the answer comes back with a few links. Those links are not simply the top of a search result page. Two separate things had to happen: the assistant had to fetch the page, and then it had to find a passage it could use.</p>
+
+<p>Most advice on AI visibility mixes the two. Here is what each gate requires, according to the pages that set the rules and the one study that measured what changes visibility in those answers.</p>
+
+<h2>The first gate: the page has to be fetched</h2>
+
+<p>Google's guidance on AI features says the best practices for search still apply, that a page must be indexed and eligible to be shown in Google Search with a snippet, and that structured data is not required for generative AI search. It also says these features may use query fan-out, issuing several related searches across subtopics and data sources, so a page can be reached by a query the customer never typed.</p>
+
+<p>For ChatGPT the switch is in robots.txt. OpenAI runs OAI-SearchBot for search and GPTBot for training, and says the two settings are independent: a site that opts out of the search bot will not be shown in ChatGPT search answers, though it can still appear as a navigational link. Blocking the training bot does not remove the site from search answers. The <a href="/en/blog/geo-ai-search-future-kuwait/">summary of what Google and OpenAI say about these features</a> is on the blog, with the pages dated.</p>
+
+<h2>The second gate: the passage has to be usable</h2>
+
+<p>The second gate is the one an owner can improve by writing differently. There is published evidence that adding sources, quotations and statistics raises visibility. A 2024 study presented at the ACM SIGKDD conference built a benchmark of 10,000 queries and tested ways of rewriting pages. Adding citations, quotations from relevant sources and statistics raised a page's visibility by up to about 40 percent on that benchmark, and on Perplexity, where the same methods were tested again, the best single gain was 37 percent from adding statistics, on one of the two measures.</p>
+
+<p>The study models an answer as sentences, each one backed by sources it cited. That number is a result on a benchmark built by researchers, not a promise about any particular site, and the paper notes that the effect varies by domain. What the study does not test is length, so the next part is a working rule rather than a finding: a page that states a fact plainly, in one sentence, is easier to lift than a page that approaches the same fact over three paragraphs.</p>
+
+<h2>What a quotable paragraph looks like</h2>
+
+<p>Compare two ways of writing the same sentence.</p>
+
+<p>The vague version: years of experience, professional service, competitive prices.</p>
+
+<p>The usable version: Google allows up to 20 service areas on a Business Profile, chosen by city or postal code, and does not offer a radius. That comes from Google's help page on service areas, read in December 2026. The rule is set out for Kuwaiti businesses in the <a href="/en/blog/service-area-google-business-profile-kuwait/">guide to service areas and addresses</a>.</p>
+
+<p>The second can be lifted without editing: a specific limit, the name of the source, the fact that the limit is Google's rather than the writer's opinion, and a date. The first cannot be used for anything, because there is nothing in it to check.</p>
+
+<p>The pattern holds for a service page, a price list or an answer to a common question. A direct answer in the first sentence of a section. A number with its unit, or a named limit. The source, if the fact came from somewhere else. A date, if the fact can change. One idea per paragraph, and the words a customer would use rather than the words an agency would.</p>
+
+<h2>What does not help</h2>
+
+<p>Google says plainly that you do not need to create new machine readable files, AI text files or special schema.org markup to appear in AI features, and that an llms.txt file neither harms nor helps as far as Google is concerned. Structured data is still worth having, provided it matches the text a visitor can see.</p>
+
+<p>None of the three sources describes a way to pay for a place inside an answer. That makes any offer of a guaranteed position in AI answers a claim with nothing behind it.</p>
+
+<h2>A check you can run this week</h2>
+
+<p>Pick one question a customer asks you, the kind a person would type into a chat box rather than a search bar. Ask it in Google, where AI features may appear, and in ChatGPT. Write down whether any page of yours is cited.</p>
+
+<ul>
+  <li>If nothing of yours appears anywhere, start with the first gate: check robots.txt for Googlebot and OAI-SearchBot, check that the page is indexed, and check the hosting or CDN rules, since a block there hides the page from every crawler.</li>
+  <li>If the page is indexed but never cited, work on the second gate: find the section that should answer the question, and rewrite the first sentence as a direct answer with a source and a date. Leave the rest of the page alone.</li>
+</ul>
+
+<p>Google reports traffic from its AI features in the Search Console Performance report, under the Web search type.</p>
+
+<p>An AI answer is assembled from pages it could fetch and passages it could use. Those are two different problems, and only the second one is solved by writing.</p>
+
+<p>webinOO is an independent practice in Kuwait covering web design, local SEO and visibility in search and AI answers. The service side is on the <a href="/en/services/geo-ai-search-kuwait/">GEO and AI search page</a>, and local profile work is covered under <a href="/en/services/local-seo-kuwait/">local SEO in Kuwait</a>. Questions go to the <a href="/en/contact/">contact page</a>.</p>
+
+<h2>Sources</h2>
+
+<ul>
+  <li>Google Search Central, "AI features and your website": <a href="https://developers.google.com/search/docs/appearance/ai-features" rel="noopener" target="_blank">developers.google.com/search/docs/appearance/ai-features</a></li>
+  <li>OpenAI, "Overview of OpenAI Crawlers": <a href="https://developers.openai.com/api/docs/bots" rel="noopener" target="_blank">developers.openai.com/api/docs/bots</a></li>
+  <li>Aggarwal et al., "GEO: Generative Engine Optimization", KDD 2024: <a href="https://arxiv.org/abs/2311.09735" rel="noopener" target="_blank">arxiv.org/abs/2311.09735</a></li>
+</ul>
+
+<p>All three read live on 10 December 2026.</p>
 `
   }
 ];

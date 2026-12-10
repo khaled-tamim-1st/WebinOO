@@ -64,6 +64,7 @@ const articleSchema = {
     },
   },
   keywords: post.tags.join(', '),
+  ...(post.image ? { image: [`${siteBase}${post.image}`] } : {}),
 };
 ---
 
@@ -72,6 +73,10 @@ const articleSchema = {
   description={post.description}
   schema={articleSchema}
   lang="en"
+  ogImage={post.image ? `${siteBase}${post.image}` : undefined}
+  ogImageAlt={post.image ? post.h1 : undefined}
+  ogImageWidth={post.image ? 1200 : undefined}
+  ogImageHeight={post.image ? 630 : undefined}
 >
   <Header slot="header" lang="en" />
 
@@ -110,6 +115,19 @@ const articleSchema = {
     <!-- Article Body -->
     <article class="container article-container">
       <div class="article-card-main">
+        {post.image && (
+          <figure class="article-featured">
+            <img
+              src={post.image}
+              alt={post.h1}
+              width="1200"
+              height="630"
+              loading="eager"
+              decoding="async"
+            />
+          </figure>
+        )}
+
         <div class="markdown-content" set:html={post.contentHtml} />
 
         <!-- Tags Row -->
@@ -156,6 +174,18 @@ const articleSchema = {
 </BaseLayout>
 
 <style>
+  .article-featured {
+    margin: 0 0 var(--space-8);
+  }
+
+  .article-featured img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-lg, 12px);
+    border: 1px solid var(--color-border, #e5e0ea);
+  }
+
   .article-page {
     padding-bottom: var(--space-20);
     direction: ltr;
