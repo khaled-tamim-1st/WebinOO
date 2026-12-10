@@ -6,6 +6,10 @@ export interface AlternateLink {
   href: string;
 }
 
+// Used only when a caller passes no origin, which is the case for the language
+// switcher: it reads the pathname from the returned links, not the full URL.
+// If the site base ever changes, this constant and Astro's `site` config have to
+// move together, because the hreflang tags use the full URL from here.
 const FALLBACK_ORIGIN = 'https://webinoo.online';
 
 /**
