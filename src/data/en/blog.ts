@@ -802,7 +802,7 @@ export const enBlogPosts: EnBlogPost[] = [
 
 <h2>The second gate: the passage has to be usable</h2>
 
-<p>The second gate is the one an owner can improve by writing differently. There is published evidence that adding sources, quotations and statistics raises visibility. A 2024 study presented at the ACM SIGKDD conference built a benchmark of 10,000 queries and tested ways of rewriting pages. Adding citations, quotations from relevant sources and statistics raised a page's visibility by up to about 40 percent on that benchmark, and on Perplexity, where the same methods were tested again, with Statistics Addition reaching 37 percent on one of the two measures.</p>
+<p>The second gate is the one an owner can improve by writing differently. There is published evidence that adding sources, quotations and statistics raises visibility. A 2024 study presented at the ACM SIGKDD conference built a benchmark of 10,000 queries and tested ways of rewriting pages. Adding citations, quotations from relevant sources and statistics raised a page's visibility by up to about 40 percent on that benchmark, and on Perplexity, where the same methods were tested again, Statistics Addition reached 37 percent on one of the two measures.</p>
 
 <p>The study models an answer as sentences, each one backed by sources it cited. That number is a result on a benchmark built by researchers, not a promise about any particular site, and the paper notes that the effect varies by domain. What the study does not test is length, so the next part is a working rule rather than a finding: a page that states a fact plainly, in one sentence, is easier to lift than a page that approaches the same fact over three paragraphs.</p>
 
@@ -812,7 +812,7 @@ export const enBlogPosts: EnBlogPost[] = [
 
 <p>The vague version: years of experience, professional service, competitive prices.</p>
 
-<p>The usable version: Google allows up to 20 service areas on a Business Profile, chosen by city, postal code or other area, and the help page lists no radius option. That comes from Google's help page on service areas, read in December 2026. The rule is set out for Kuwaiti businesses in the <a href="/en/blog/service-area-google-business-profile-kuwait/">guide to service areas and addresses</a>.</p>
+<p>The usable version: Google allows up to 20 service areas on a Business Profile, chosen by city, postal code or other area, and lists no radius option. That comes from Google's help page on service areas, read in December 2026. The rule is set out for Kuwaiti businesses in the <a href="/en/blog/service-area-google-business-profile-kuwait/">guide to service areas and addresses</a>.</p>
 
 <p>The second can be lifted without editing: a specific limit, the name of the source, the fact that the limit is Google's rather than the writer's opinion, and a date. The first cannot be used for anything, because there is nothing in it to check.</p>
 
