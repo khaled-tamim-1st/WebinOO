@@ -849,5 +849,96 @@ export const enBlogPosts: EnBlogPost[] = [
 
 <p>All three read live on 10 December 2026.</p>
 `
+  },
+  {
+    slug: 'before-you-hire-a-web-developer-kuwait',
+    title: 'Before You Hire a Web Developer in Kuwait: A Checklist | webinOO',
+    description: 'Before you pay a developer in Kuwait: the one action the site must produce, who answers the phone, who owns the domain, and what to check on delivery.',
+    h1: 'Before You Hire a Web Developer in Kuwait: A Practical Checklist',
+    pubDate: new Date('2026-12-10'),
+    author: 'webinOO',
+    category: 'Kuwait Web Design',
+    tags: ['Hiring a Web Developer', 'Web Design Kuwait', 'Website Project', 'Domain Ownership', 'Website Handover'],
+    targetKeyword: 'before you hire a web developer in kuwait',
+    readTimeMinutes: 7,
+    image: '/blog/before-you-hire-a-web-developer-kuwait.png',
+    contentHtml: `
+<p>Most small businesses in Kuwait that end up with a website they cannot use did not have a design problem. They had a decision problem: nobody wrote down what the site was supposed to do, so every later choice was made by whoever was available that week.</p>
+
+<p>What follows is the list to work through before the first meeting. It takes about an hour to fill in, and most of it is settled before any design file is opened.</p>
+
+<h2>1. Write the one action the site must produce</h2>
+
+<p>Not "be online". One action: a phone call, a WhatsApp message, a booking, a form submission. Write it on one line and put it at the top of the file.</p>
+
+<p>If the site has two equal goals, it has none. A pest control company needs the phone number pressed. A clinic needs the appointment. A restaurant needs the menu and the location. Everything else on the page either helps that action or gets in its way.</p>
+
+<h2>2. Decide who answers the messages</h2>
+
+<p>A site that generates calls nobody answers is worse than no site: the customer calls once, gets nothing, and does not call again. Before launch, agree who receives the messages, in which hours, and what happens on a Friday.</p>
+
+<p>This sounds obvious. It is the single most common reason a new site produces no results.</p>
+
+<h2>3. Put the business details in one document</h2>
+
+<p>Business name in Arabic and English exactly as it should appear, phone, WhatsApp, address, working hours, and the services in the order you want to sell them. The same text goes to the website, the Google Business Profile, and every directory.</p>
+
+<p>Inconsistent details across listings confuse customers and search engines. The <a href="/en/blog/local-seo-google-maps-kuwait/">guide to Google Maps profiles in Kuwait</a> covers what Google itself checks, and fixing the details later is much more work than writing them once.</p>
+
+<h2>4. Ask for a written scope before a design</h2>
+
+<p>A quote is not a scope. The scope should list the pages and the purpose of each one, whether Arabic and English are two separate builds or one translated page, where the forms send their messages, and who writes the text and supplies the photographs.</p>
+
+<p>It should also say what is not included: extra pages after sign-off, copywriting, photography, and any advertising. Without that list, the first month after launch becomes a negotiation.</p>
+
+<p>The page list is also the only honest way to compare two quotes. A cheaper quote usually has fewer pages, no Arabic version, or no text. What each tier normally contains is set out in the <a href="/en/blog/website-cost-kuwait-2026/">guide to website costs in Kuwait</a>, so the two documents can be read together.</p>
+
+<h2>5. Ask what happens to the content after launch</h2>
+
+<p>Who can edit the text, and can you add a service page without calling the developer? If the answer is "send the text over", you will stop updating the site within three months.</p>
+
+<p>A simple rule: you should be able to change a price, a phone number, and a working-hours line without a support ticket.</p>
+
+<h2>6. Ask for the numbers before you pay</h2>
+
+<p>Speed, mobile layout, and whether the pages are indexed in Google. These are measurable, and they are measurable by you, not only by the person selling the site.</p>
+
+<p>Google's Core Web Vitals set the speed targets: the largest content element should appear within 2.5 seconds, interaction should respond within 200 milliseconds, and the layout should not shift more than 0.1. The definitions and thresholds are on the <a href="https://web.dev/articles/vitals" rel="noopener" target="_blank">web.dev page on Core Web Vitals</a>. Open the site on a phone on mobile data, not office wifi.</p>
+
+<p>Mobile is not optional for a different reason. Google's documentation states that it uses the mobile version of a site's content, crawled with the smartphone agent, for indexing and ranking. A desktop-only layout is therefore judged on a screen most of your customers never use.</p>
+
+<p>On indexing, Google states in its <a href="https://developers.google.com/search/docs/essentials" rel="noopener" target="_blank">Search Essentials</a> that appearing in search results costs no money. The check is the Page indexing report in Search Console, which lists which addresses are indexed and which are not, and why. If the site is not in Google after a month, ask for that report rather than an explanation.</p>
+
+<h2>7. Put ownership and maintenance in writing</h2>
+
+<p>Who pays for the domain and hosting, whose account they are registered under, and what happens if you stop working with the developer. Domain and hosting should be in the business's own name from day one.</p>
+
+<p>Businesses lose their whole online presence over a domain registered on someone else's account. It is a five-minute fix before launch and a disaster after. The same document should say who maintains the site, how fast they respond, and what is charged, which is the work described on the <a href="/en/services/hosting-maintenance-kuwait/">hosting and maintenance page</a>.</p>
+
+<h2>8. Use the handover checklist on delivery</h2>
+
+<p>Section 7 asked for the accounts to be in your name. On delivery, verify that rather than take it: ask for one page listing every account with the email address it is registered under, covering the website admin, the hosting panel, the domain registrar, the Google Business Profile, analytics, and Search Console. Then log in to each one yourself, on your own device. A password sent by message is not access until you have used it.</p>
+
+<p>Ask for an export of the content as well, meaning the pages and the images, so that a future move does not start from zero. Finally, agree who takes backups and how often, because a backup nobody has tested is not a backup.</p>
+
+<h2>9. Budget for the first three months</h2>
+
+<p>Launch is the beginning. The first three months are indexing, fixing forms, adding the pages you forgot, and answering the questions customers actually ask. A site with no follow-up work is a brochure nobody opens twice.</p>
+
+<p>None of this is technical. It is the difference between a site that exists and a site that works.</p>
+
+<p>webinOO is an independent practice in Kuwait covering web design, local SEO and visibility in search and AI answers. If a site is already live and the technical side needs checking, that is the work on the <a href="/en/services/web-design-kuwait/">web design page</a>, and the <a href="/en/blog/website-cost-kuwait-2026/">pricing guide</a> covers what each tier includes. Questions go to the <a href="/en/contact/">contact page</a>.</p>
+
+<h2>Sources</h2>
+
+<ul>
+  <li>web.dev, "Web Vitals": <a href="https://web.dev/articles/vitals" rel="noopener" target="_blank">web.dev/articles/vitals</a></li>
+  <li>Google Search Central, "Mobile-first indexing best practices": <a href="https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing" rel="noopener" target="_blank">developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing</a></li>
+  <li>Google Search Central, "Search Essentials": <a href="https://developers.google.com/search/docs/essentials" rel="noopener" target="_blank">developers.google.com/search/docs/essentials</a></li>
+  <li>Search Console Help, "Page indexing report": <a href="https://support.google.com/webmasters/answer/7440203" rel="noopener" target="_blank">support.google.com/webmasters/answer/7440203</a></li>
+</ul>
+
+<p>All four read live on 10 December 2026.</p>
+`
   }
 ];
