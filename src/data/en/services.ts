@@ -573,7 +573,7 @@ export const enServices: EnService[] = [
       },
       {
         question: 'What happens if our website encounters a sudden technical glitch?',
-        answer: 'Our engineering team is immediately notified via automated monitoring alerts and begins resolution right away. You can also contact our team directly via WhatsApp for instant priority attention.',
+        answer: 'We are immediately notified via automated monitoring alerts and begin resolution right away. You can also contact us directly via WhatsApp for instant priority attention.',
       },
       {
         question: 'How frequently are website backups taken, and where are they stored?',
@@ -596,7 +596,7 @@ export const enServices: EnService[] = [
 </ul>
 
 <h2>Dedicated Kuwait WhatsApp Technical Support</h2>
-<p>Forget the frustration of dealing with faceless international ticket queues when an urgent update is needed. Our team is available directly over WhatsApp during Kuwait business hours to ensure your digital presence remains flawless.</p>
+<p>Forget the frustration of dealing with faceless international ticket queues when an urgent update is needed. We are available directly over WhatsApp during Kuwait business hours to ensure your digital presence remains flawless.</p>
 `,
   },
 ];
