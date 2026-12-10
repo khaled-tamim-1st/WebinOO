@@ -1,5 +1,6 @@
 ---
-import { getLangFromUrl, useTranslatedPath } from '@/i18n/utils';
+import { getLangFromUrl } from '@/i18n/utils';
+import { getAlternateLinks } from '@/lib/hreflang';
 
 export interface Props {
   class?: string;
@@ -8,14 +9,21 @@ export interface Props {
 const { class: className = '' } = Astro.props;
 const currentUrl = Astro.url;
 const currentLang = getLangFromUrl(currentUrl);
-const translatePath = useTranslatedPath(currentLang);
 
 const targetLang = currentLang === 'ar' ? 'en' : 'ar';
 const targetLabel = currentLang === 'ar' ? 'EN' : 'عربي';
-const is404 = currentUrl.pathname.includes('404');
-const targetHref = is404
-  ? (targetLang === 'en' ? '/en/' : '/')
-  : translatePath(currentUrl.pathname, targetLang);
+
+// Same source of truth as the hreflang tags: a page whose counterpart does not
+// exist has no alternate to link to, so the button falls back to the target
+// language's blog index on a blog post, and to its home page anywhere else.
+const alternates = await getAlternateLinks(currentUrl.pathname);
+const alternate = alternates.find((link) => link.hreflang === targetLang);
+const path = currentUrl.pathname;
+const isBlog = path === '/blog' || path.startsWith('/blog/') || path === '/en/blog' || path.startsWith('/en/blog/');
+const fallbackHref = isBlog
+  ? (targetLang === 'en' ? '/en/blog/' : '/blog/')
+  : (targetLang === 'en' ? '/en/' : '/');
+const targetHref = alternate ? new URL(alternate.href).pathname : fallbackHref;
 ---
 
 <a
